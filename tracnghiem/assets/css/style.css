@@ -1,0 +1,77 @@
+ :root {
+      --primary: #1e88e5;
+      --secondary: #ff9800;
+      --bg: #f5f5f5;
+      --text: #333;
+      --white: #fff;
+      --yellow: #ffc107;
+      --green: #4caf50;
+      --purple: #9c27b0;
+      --red: #f44336;
+      --blue: #2196f3;
+}
+
+body {
+    margin: 0;  font-family: 'Roboto Slab', serif;
+    background: var(--bg);  color: var(--text);
+}
+a { text-decoration: none; }
+a:hover { text-decoration: underline; font-weight: bold; }
+
+/* Header */
+header {
+    background: var(--primary);   color: var(--white);  padding: 10px 20px;
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
+}
+header .logo {  font-weight: bold; font-size: 20px; }
+
+nav ul { list-style: none;  margin: 0; padding: 0; display: flex; gap: 15px; }
+nav ul li a { color: var(--white); text-decoration: none; font-weight: 500;}
+
+.user-info { font-size: 14px; margin-top: 5px; }
+.user-info a {  color: yellow; text-decoration: none; margin-left: 5px;}
+
+/* Main */
+main {  padding: 20px; display: grid; grid-template-columns: 2fr 1fr; gap: 20px;}
+
+section.content-section, aside .content-section {
+    background: var(--white);  border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px;
+}
+
+section.content-section h2,  aside .content-section h2 {
+    margin: 0;   font-size: 18px; padding: 8px 12px;
+    border-radius: 8px 8px 0 0;  font-weight: 600;
+}
+
+/* Màu cho từng section */
+.highlight h2 { background: var(--yellow); color: #000; }
+.courses h2 { background: var(--green); color: #fff; }
+
+.notice h2 { background: var(--red); color: #fff; }
+.ranking h2 { background: var(--blue); color: #fff; }
+
+/* Bảng xếp hạng */
+.ranking-list { list-style: none;  padding: 15px; margin: 0; }
+.ranking-list li {
+    background: #f0f7ff;   margin-bottom: 8px; padding: 10px;
+    border-radius: 6px;   display: flex;
+    justify-content: space-between; font-weight: bold;
+}
+.ranking-list li span.score { color: var(--secondary); }
+
+footer { background: var(--primary); color: var(--white); text-align: center;
+    padding: 15px; margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {    flex-direction: column; align-items: flex-start;}
+    nav ul {  flex-direction: column; gap: 10px; margin: 10px 0; width: 100%;}
+    nav ul li a { display: block; padding: 8px;
+    background: rgba(255,255,255,0.1); border-radius: 4px;
+    }
+    main {  grid-template-columns: 1fr;}
+}
+
+

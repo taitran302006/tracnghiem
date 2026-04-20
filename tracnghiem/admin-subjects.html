@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin layout</title>
+  <link rel="stylesheet" href="assets/css/styleAdmin.css">
+  <style>
+  #subjects h2 { font-size: 1.2em; margin-bottom:15px; margin-top:0px}
+  .subjects .subject {
+    display: grid; 
+    grid-template-columns: 80px auto 200px 200px 200px ;
+    padding: 0px 10px;  margin: 10px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.5);  
+  }
+  .subjects a {color: var(--primary); font-size: 18px; }
+  .btn-xoa { 
+    background-color: var(--red); padding: 8px 15px;  font-size: 15px!important;
+    color: var(--white); 
+    font-weight: 600; border: none; border-radius: 5px; margin-right: 10px
+  }
+  .btn-sua { 
+    background-color: var(--primary);  color: var(--white) !important; 
+    padding: 8px 15px;  font-size: 15px !important;
+    font-weight: 600;
+    border: none; border-radius: 5px; 
+    margin-left: 10px
+  }
+  .addsubject { float:right; color:var(--blue)}
+</style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <div class="user-info"> </div>
+  </header>
+  <nav class="menu"> </nav>
+  <main>  </main>
+</body>
+</html>
+
+<script type="module">
+    import CommonController from "./controllers/CommonController.js";
+
+    CommonController.showAdminInfo(); //hiện lời chào
+    CommonController.showAdminMenu();// hiện admin menu
+</script>
+
+<script type="module">
+   import SubjectController from "./controllers/SubjectController.js";
+   SubjectController.showAdminSubjects(); //hiện các subjext
+</script>

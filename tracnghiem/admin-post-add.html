@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin layout</title>
+  <link rel="stylesheet" href="assets/css/styleAdmin.css">
+  <script src="https://cdn.ckeditor.com/ckeditor5/35.0.1/classic/ckeditor.js"></script>
+  <style>
+    #posts h2 { font-size: 1.2em; margin-bottom:15px; margin-top:0px}
+    .addpost { float:right; color:var(--blue)}
+    .formaddpost { display: grid; gap:25px; grid-template-columns: auto auto; }
+    .formaddpost input, .formaddpost select  {
+        width: 100%;  outline: none; height: 35px;font-size: 18px;
+        border: var(--primary) 1px solid;
+    }
+    .formaddpost .noidung {  grid-column: span 2; }
+    .ck-editor__editable_inline {
+        min-height: 200px; max-height: 500px; overflow-y: auto; 
+        border: var(--primary) 1px solid;
+      }
+    .formaddpost .nut { 
+        background-color: var(--secondary);  color:var(--bg); padding: 10px 20px;
+        border: none; font-size: 1em; font-weight: 600;
+      }
+    </style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <div class="user-info"> </div>
+  </header>
+  <nav class="menu"> </nav>
+  <main>  </main>
+</body>
+</html>
+
+<script type="module">
+    import CommonController from "./controllers/CommonController.js";
+
+    CommonController.showAdminInfo(); //hiện lời chào
+    CommonController.showAdminMenu();// hiện admin menu
+</script>
+
+<script type="module">
+  import PostController from "./controllers/PostController.js";
+  PostController.showFormAddPost(); //form thêm bài viết
+</script>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trắc nghiệm kiến thức</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Nhúng font icon awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    main { display: block; }
+    #posts h2 { 
+      font-size: 1.2em; margin-bottom:15px; margin-top:0px
+    }
+    .post {
+      background: var(--white);  padding: 20px;
+      text-align: justify;  
+      font-size: 1.3em; line-height: 150%;
+    }
+    .post pre { font-size: 1.2em;}
+  </style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <nav class="menu"><ul><li><a href="#">Môn học</a><a href="#">Bài thi</a></li></ul></nav>
+    <div class="user-info"> Hi Tèo<a href="#">Đổi MK</a></div>
+  </header>
+
+  <main>
+    <section id="post">
+
+    </section>
+  </main>
+
+  <footer> 
+    <p>Website Trắc nghiệm kiến thức – công cụ học tập và rèn luyện dành cho sinh viên IT</p>
+  </footer>
+</body>
+</html>
+<script type="module">
+  //hiện các thành phần trong layout: menu, footer,...
+  import CommonController from "./controllers/CommonController.js";
+  CommonController.showMenu();  //hiện menu
+  CommonController.showUserInfo();//hiện lời chào
+  CommonController.showFooter();//hiện lời chào
+</script>
+
+<script type="module">
+  const params = new URLSearchParams(location.search)
+  const id = params.get("id")
+  import PostController from "./controllers/PostController.js";
+  PostController.showPostDetail(id); //Hiện bài viết
+</script>

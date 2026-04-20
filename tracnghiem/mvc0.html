@@ -1,0 +1,22 @@
+<body>
+    <h1>Danh sách môn học</h1>
+    <ul id="subject-list"></ul>
+<body>
+</body>
+<script>
+//mvc0.html
+async function loadSubjects() {
+   
+    let url="https://tracnghiemfal2025-default-rtdb.asia-southeast1.firebasedatabase.app/subject.json"
+    const response = await fetch(url);
+    const data = await response.json();
+    console.log("Dữ liệu nhận được:", data);
+    let str=``;
+    for (let i in data) { 
+        str+= `<li> ${data[i].name} - ${data[i].icon}</li>`
+    }
+    document.getElementById("subject-list").innerHTML = str; 
+}
+
+loadSubjects();
+</script>

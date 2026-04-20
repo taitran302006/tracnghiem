@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin layout</title>
+  <link rel="stylesheet" href="assets/css/styleAdmin.css">
+  <style>
+  #posts h2 { font-size: 1.2em; margin-bottom:15px; margin-top:0px}
+  .posts {display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(30%, 1fr)) }
+  .posts .post {
+    background: var(--white);  border-radius: 8px; 
+    padding: 20px; text-align: text-center;    
+    box-shadow: 0 1px 4px rgba(0,0,0,0.5);  display: flex; 
+  }
+  .posts .post img { width: 90px;  height: 90px; margin-right: 10px;}
+  .posts .post h3 a {color: var(--primary); font-size: 18px; }
+  .btn-xoa { 
+    background-color: var(--red); padding: 8px 15px; color: var(--white); 
+    font-weight: 600; border: none; border-radius: 5px; margin-right: 10px
+  }
+  .btn-sua { 
+    background-color: var(--primary); padding: 8px 15px; color: var(--white); 
+    font-weight: 600;border: none; border-radius: 5px; margin-right: 10px
+  }
+  .addpost { float:right; color:var(--blue)}
+</style>
+
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <div class="user-info"> </div>
+  </header>
+  <nav class="menu"> </nav>
+  <main>  </main>
+</body>
+</html>
+
+<script type="module">
+    import CommonController from "./controllers/CommonController.js";
+
+    CommonController.showAdminInfo(); //hiện lời chào
+    CommonController.showAdminMenu();// hiện admin menu
+</script>
+
+<script type="module">
+   import PostController from "./controllers/PostController.js";
+   PostController.showAdminPosts(); //hiện các bài viết
+   
+</script>

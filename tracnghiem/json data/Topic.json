@@ -1,0 +1,137 @@
+[
+  { "id": 1, "subject_id": 1, "name": "Giới thiệu HTML5", "description": "Khái niệm, cấu trúc tài liệu HTML5", "order": 1, "icon": "fas fa-code", "status": "active" },
+  { "id": 2, "subject_id": 1, "name": "Các thẻ HTML cơ bản", "description": "Thẻ văn bản, hình ảnh, liên kết", "order": 2, "icon": "fas fa-paragraph", "status": "active" },
+  { "id": 3, "subject_id": 1, "name": "Biểu mẫu trong HTML5", "description": "Tạo form, input, validation", "order": 3, "icon": "fas fa-list-alt", "status": "active" },
+
+  { "id": 4, "subject_id": 2, "name": "JavaScript cơ bản", "description": "Biến, kiểu dữ liệu, toán tử", "order": 1, "icon": "fab fa-js-square", "status": "active" },
+  { "id": 5, "subject_id": 2, "name": "Câu lệnh điều kiện & vòng lặp", "description": "If, switch, for, while", "order": 2, "icon": "fas fa-random", "status": "active" },
+  { "id": 6, "subject_id": 2, "name": "DOM và sự kiện", "description": "Truy xuất và thao tác DOM", "order": 3, "icon": "fas fa-mouse-pointer", "status": "active" },
+
+  { "id": 7, "subject_id": 3, "name": "OOP trong JavaScript", "description": "Khái niệm và lợi ích OOP", "order": 1, "icon": "fas fa-cube", "status": "active" },
+  { "id": 8, "subject_id": 3, "name": "Class và Object", "description": "Định nghĩa class, tạo object", "order": 2, "icon": "fas fa-cubes", "status": "active" },
+  { "id": 9, "subject_id": 3, "name": "Kế thừa và đóng gói", "description": "Inheritance, encapsulation", "order": 3, "icon": "fas fa-box", "status": "active" },
+
+  { "id": 10, "subject_id": 4, "name": "Git cơ bản", "description": "Khởi tạo, commit, branch", "order": 1, "icon": "fab fa-git", "status": "active" },
+  { "id": 11, "subject_id": 4, "name": "GitHub cơ bản", "description": "Push, pull, fork, pull request", "order": 2, "icon": "fab fa-github", "status": "active" },
+  { "id": 12, "subject_id": 4, "name": "Quy trình làm việc nhóm", "description": "Gitflow, code review", "order": 3, "icon": "fas fa-users", "status": "active" },
+
+  { "id": 13, "subject_id": 5, "name": "Giới thiệu Node.js", "description": "Cài đặt và chạy Node.js", "order": 1, "icon": "fab fa-node-js", "status": "active" },
+  { "id": 14, "subject_id": 5, "name": "Express cơ bản", "description": "Tạo server với Express", "order": 2, "icon": "fas fa-server", "status": "active" },
+  { "id": 15, "subject_id": 5, "name": "Xử lý route và middleware", "description": "Router, middleware cơ bản", "order": 3, "icon": "fas fa-route", "status": "active" },
+
+  { "id": 16, "subject_id": 6, "name": "Giới thiệu MySQL", "description": "Cấu trúc và câu lệnh cơ bản", "order": 1, "icon": "fas fa-database", "status": "active" },
+  { "id": 17, "subject_id": 6, "name": "CRUD với SQL", "description": "Insert, select, update, delete", "order": 2, "icon": "fas fa-edit", "status": "active" },
+  { "id": 18, "subject_id": 6, "name": "Quan hệ giữa các bảng", "description": "Primary key, foreign key", "order": 3, "icon": "fas fa-project-diagram", "status": "active" },
+
+  { "id": 19, "subject_id": 7, "name": "Giới thiệu MongoDB", "description": "Cài đặt, kết nối cơ bản", "order": 1, "icon": "fas fa-leaf", "status": "active" },
+  { "id": 20, "subject_id": 7, "name": "CRUD với MongoDB", "description": "InsertOne, Find, UpdateOne", "order": 2, "icon": "fas fa-edit", "status": "active" },
+  { "id": 21, "subject_id": 7, "name": "Schema và Collection", "description": "Tổ chức dữ liệu trong MongoDB", "order": 3, "icon": "fas fa-table", "status": "active" },
+
+  { "id": 22, "subject_id": 8, "name": "React cơ bản", "description": "Component, JSX", "order": 1, "icon": "fab fa-react", "status": "active" },
+  { "id": 23, "subject_id": 8, "name": "Props và State", "description": "Truyền dữ liệu giữa component", "order": 2, "icon": "fas fa-exchange-alt", "status": "active" },
+  { "id": 24, "subject_id": 8, "name": "Hooks cơ bản", "description": "useState, useEffect", "order": 3, "icon": "fas fa-plug", "status": "active" },
+
+  { "id": 25, "subject_id": 9, "name": "Angular cơ bản", "description": "Cấu trúc dự án Angular", "order": 1, "icon": "fab fa-angular", "status": "active" },
+  { "id": 26, "subject_id": 9, "name": "Component và Module", "description": "Cách tạo component", "order": 2, "icon": "fas fa-puzzle-piece", "status": "active" },
+  { "id": 27, "subject_id": 9, "name": "Routing và Service", "description": "Điều hướng và gọi API", "order": 3, "icon": "fas fa-route", "status": "active" },
+
+  { "id": 28, "subject_id": 10, "name": "Vue.js cơ bản", "description": "Data binding, directives", "order": 1, "icon": "fab fa-vuejs", "status": "active" },
+  { "id": 29, "subject_id": 10, "name": "Component trong Vue", "description": "Tạo và tái sử dụng component", "order": 2, "icon": "fas fa-puzzle-piece", "status": "active" },
+  { "id": 30, "subject_id": 10, "name": "Vue Router và Vuex", "description": "Quản lý trạng thái và điều hướng", "order": 3, "icon": "fas fa-random", "status": "active" },
+
+  { "id": 31, "subject_id": 11, "name": "API RESTful cơ bản", "description": "Khái niệm và nguyên tắc thiết kế", "order": 1, "icon": "fas fa-network-wired", "status": "active" },
+  { "id": 32, "subject_id": 11, "name": "HTTP Methods", "description": "GET, POST, PUT, DELETE", "order": 2, "icon": "fas fa-exchange-alt", "status": "active" },
+  { "id": 33, "subject_id": 11, "name": "Thiết kế endpoint", "description": "Cấu trúc URL RESTful", "order": 3, "icon": "fas fa-link", "status": "active" },
+
+  { "id": 34, "subject_id": 12, "name": "Giới thiệu TypeScript", "description": "Khái niệm và lợi ích", "order": 1, "icon": "fas fa-code", "status": "active" },
+  { "id": 35, "subject_id": 12, "name": "Kiểu dữ liệu và Interface", "description": "Type, interface cơ bản", "order": 2, "icon": "fas fa-tags", "status": "active" },
+  { "id": 36, "subject_id": 12, "name": "Class và Generics", "description": "Lập trình hướng đối tượng với TS", "order": 3, "icon": "fas fa-cube", "status": "active" },
+
+  { "id": 37, "subject_id": 13, "name": "Giới thiệu Firebase", "description": "Auth, Firestore, Hosting", "order": 1, "icon": "fas fa-fire", "status": "active" },
+  { "id": 38, "subject_id": 13, "name": "Authentication với Firebase", "description": "Đăng nhập Email, Google", "order": 2, "icon": "fas fa-user-lock", "status": "active" },
+  { "id": 39, "subject_id": 13, "name": "Realtime Database", "description": "Lưu và đọc dữ liệu realtime", "order": 3, "icon": "fas fa-database", "status": "active" },
+
+  { "id": 40, "subject_id": 14, "name": "PHP cơ bản", "description": "Biến, hàm, xử lý form", "order": 1, "icon": "fab fa-php", "status": "active" },
+  { "id": 41, "subject_id": 14, "name": "Laravel cơ bản", "description": "MVC và route trong Laravel", "order": 2, "icon": "fas fa-code-branch", "status": "active" },
+  { "id": 42, "subject_id": 14, "name": "Migration và Eloquent", "description": "ORM và database migration", "order": 3, "icon": "fas fa-database", "status": "active" },
+
+  { "id": 43, "subject_id": 15, "name": "Python cơ bản", "description": "Biến, kiểu dữ liệu, vòng lặp", "order": 1, "icon": "fab fa-python", "status": "active" },
+  { "id": 44, "subject_id": 15, "name": "Django cơ bản", "description": "Cấu trúc dự án Django", "order": 2, "icon": "fas fa-project-diagram", "status": "active" },
+  { "id": 45, "subject_id": 15, "name": "Django ORM", "description": "Làm việc với database trong Django", "order": 3, "icon": "fas fa-database", "status": "active" },
+
+  { "id": 46, "subject_id": 16, "name": "Kỹ năng debug cơ bản", "description": "Sử dụng console, breakpoints", "order": 1, "icon": "fas fa-bug", "status": "active" },
+  { "id": 47, "subject_id": 16, "name": "Test ứng dụng", "description": "Unit test, integration test", "order": 2, "icon": "fas fa-vial", "status": "active" },
+  { "id": 48, "subject_id": 16, "name": "Công cụ hỗ trợ debug", "description": "Chrome DevTools, VSCode", "order": 3, "icon": "fas fa-tools", "status": "active" },
+
+  { "id": 49, "subject_id": 17, "name": "Agile cơ bản", "description": "Tư duy và giá trị Agile", "order": 1, "icon": "fas fa-project-diagram", "status": "active" },
+  { "id": 50, "subject_id": 17, "name": "Scrum Framework", "description": "Roles, sprint, artifacts", "order": 2, "icon": "fas fa-users", "status": "active" },
+  { "id": 51, "subject_id": 17, "name": "Công cụ quản lý dự án", "description": "Jira, Trello, ClickUp", "order": 3, "icon": "fas fa-tasks", "status": "active" },
+
+  { "id": 52, "subject_id": 18, "name": "Khái niệm bảo mật web", "description": "Các mối đe dọa phổ biến", "order": 1, "icon": "fas fa-shield-alt", "status": "active" },
+  { "id": 53, "subject_id": 18, "name": "XSS và CSRF", "description": "Các kỹ thuật tấn công phổ biến", "order": 2, "icon": "fas fa-skull-crossbones", "status": "active" },
+  { "id": 54, "subject_id": 18, "name": "Mã hóa và HTTPS", "description": "SSL/TLS, hash mật khẩu", "order": 3, "icon": "fas fa-lock", "status": "active" },
+
+  { "id": 55, "subject_id": 19, "name": "Giới thiệu PWA", "description": "Ưu điểm và ứng dụng PWA", "order": 1, "icon": "fas fa-mobile-alt", "status": "active" },
+  { "id": 56, "subject_id": 19, "name": "Service Worker", "description": "Cache, offline mode", "order": 2, "icon": "fas fa-sync", "status": "active" },
+  { "id": 57, "subject_id": 19, "name": "Web App Manifest", "description": "Thêm app vào màn hình chính", "order": 3, "icon": "fas fa-file-code", "status": "active" },
+
+  { "id": 58, "subject_id": 20, "name": "Triển khai server", "description": "Cài đặt môi trường server", "order": 1, "icon": "fas fa-server", "status": "active" },
+  { "id": 59, "subject_id": 20, "name": "CI/CD cơ bản", "description": "Tự động hóa triển khai", "order": 2, "icon": "fas fa-rocket", "status": "active" },
+  { "id": 60, "subject_id": 20, "name": "Giám sát và bảo trì", "description": "Log, monitor, backup", "order": 3, "icon": "fas fa-tools", "status": "active" },
+
+
+
+  { "id": 61, "subject_id": 1, "name": "HTML Semantic", "description": "Thẻ semantic giúp SEO và accessibility", "order": 4, "icon": "fas fa-heading", "status": "active" },
+  { "id": 62, "subject_id": 1, "name": "HTML Multimedia", "description": "Thêm audio và video", "order": 5, "icon": "fas fa-video", "status": "active" },
+  { "id": 63, "subject_id": 1, "name": "HTML5 API", "description": "Canvas, Drag & Drop, Geolocation", "order": 6, "icon": "fas fa-map-marker-alt", "status": "active" },
+  { "id": 64, "subject_id": 1, "name": "HTML Tables", "description": "Tạo bảng dữ liệu", "order": 7, "icon": "fas fa-table", "status": "active" },
+  { "id": 65, "subject_id": 1, "name": "Meta Tags", "description": "Tối ưu SEO với meta tags", "order": 8, "icon": "fas fa-tags", "status": "active" },
+  { "id": 66, "subject_id": 1, "name": "Accessibility", "description": "Cải thiện trải nghiệm người dùng", "order": 9, "icon": "fas fa-universal-access", "status": "active" },
+  { "id": 67, "subject_id": 1, "name": "HTML Best Practices", "description": "Các quy tắc viết HTML chuẩn", "order": 10, "icon": "fas fa-check", "status": "active" },
+
+  { "id": 68, "subject_id": 2, "name": "Function nâng cao", "description": "Arrow function, default params", "order": 4, "icon": "fas fa-code", "status": "active" },
+  { "id": 69, "subject_id": 2, "name": "Array & Object", "description": "Array methods, object destructuring", "order": 5, "icon": "fas fa-list", "status": "active" },
+  { "id": 70, "subject_id": 2, "name": "ES6 Modules", "description": "Import/export module", "order": 6, "icon": "fas fa-cube", "status": "active" },
+  { "id": 71, "subject_id": 2, "name": "Promise & Async/Await", "description": "Xử lý bất đồng bộ", "order": 7, "icon": "fas fa-hourglass-half", "status": "active" },
+  { "id": 72, "subject_id": 2, "name": "Fetch API", "description": "Lấy dữ liệu từ server", "order": 8, "icon": "fas fa-download", "status": "active" },
+  { "id": 73, "subject_id": 2, "name": "Error Handling", "description": "Try-catch, throw error", "order": 9, "icon": "fas fa-exclamation-triangle", "status": "active" },
+  { "id": 74, "subject_id": 2, "name": "Debugging JS", "description": "Console.log, breakpoints", "order": 10, "icon": "fas fa-bug", "status": "active" },
+
+  { "id": 75, "subject_id": 3, "name": "Abstraction", "description": "Che giấu chi tiết cài đặt", "order": 4, "icon": "fas fa-eye-slash", "status": "active" },
+  { "id": 76, "subject_id": 3, "name": "Polymorphism", "description": "Đa hình trong OOP", "order": 5, "icon": "fas fa-random", "status": "active" },
+  { "id": 77, "subject_id": 3, "name": "Getter & Setter", "description": "Truy cập thuộc tính class", "order": 6, "icon": "fas fa-key", "status": "active" },
+  { "id": 78, "subject_id": 3, "name": "Static Method", "description": "Phương thức tĩnh", "order": 7, "icon": "fas fa-cog", "status": "active" },
+  { "id": 79, "subject_id": 3, "name": "Prototype", "description": "Nguyên mẫu trong JS OOP", "order": 8, "icon": "fas fa-project-diagram", "status": "active" },
+  { "id": 80, "subject_id": 3, "name": "Design Patterns cơ bản", "description": "Singleton, Factory", "order": 9, "icon": "fas fa-sitemap", "status": "active" },
+  { "id": 81, "subject_id": 3, "name": "SOLID Principles", "description": "Nguyên tắc viết OOP chuẩn", "order": 10, "icon": "fas fa-balance-scale", "status": "active" },
+
+  { "id": 82, "subject_id": 4, "name": "Git Branching nâng cao", "description": "Chiến lược branching", "order": 4, "icon": "fas fa-code-branch", "status": "active" },
+  { "id": 83, "subject_id": 4, "name": "Git Rebase & Merge", "description": "Kỹ thuật hợp nhánh", "order": 5, "icon": "fas fa-random", "status": "active" },
+  { "id": 84, "subject_id": 4, "name": "Git Tag & Release", "description": "Quản lý phiên bản", "order": 6, "icon": "fas fa-tag", "status": "active" },
+  { "id": 85, "subject_id": 4, "name": "Git Stash", "description": "Lưu tạm thay đổi", "order": 7, "icon": "fas fa-box", "status": "active" },
+  { "id": 86, "subject_id": 4, "name": "Git Hooks", "description": "Tự động hóa với hook", "order": 8, "icon": "fas fa-anchor", "status": "active" },
+
+  { "id": 87, "subject_id": 5, "name": "Node.js Event Loop", "description": "Cách hoạt động của Event Loop", "order": 4, "icon": "fas fa-sync", "status": "active" },
+  { "id": 88, "subject_id": 5, "name": "Module System", "description": "CommonJS và ES Modules", "order": 5, "icon": "fas fa-cube", "status": "active" },
+  { "id": 89, "subject_id": 5, "name": "File System", "description": "Đọc ghi file trong Node", "order": 6, "icon": "fas fa-file", "status": "active" },
+  { "id": 90, "subject_id": 5, "name": "EventEmitter", "description": "Xử lý sự kiện nội bộ", "order": 7, "icon": "fas fa-broadcast-tower", "status": "active" },
+  { "id": 91, "subject_id": 5, "name": "Stream & Buffer", "description": "Xử lý dữ liệu lớn", "order": 8, "icon": "fas fa-water", "status": "active" },
+
+  { "id": 92, "subject_id": 6, "name": "Join trong SQL", "description": "INNER, LEFT, RIGHT JOIN", "order": 4, "icon": "fas fa-link", "status": "active" },
+  { "id": 93, "subject_id": 6, "name": "Indexing", "description": "Tối ưu hóa truy vấn với index", "order": 5, "icon": "fas fa-bolt", "status": "active" },
+  { "id": 94, "subject_id": 6, "name": "Stored Procedure", "description": "Tự động hóa truy vấn", "order": 6, "icon": "fas fa-cogs", "status": "active" },
+  { "id": 95, "subject_id": 6, "name": "Trigger", "description": "Tự động thực thi khi có thay đổi", "order": 7, "icon": "fas fa-bell", "status": "active" },
+  { "id": 96, "subject_id": 6, "name": "View trong SQL", "description": "Tạo bảng ảo", "order": 8, "icon": "fas fa-eye", "status": "active" },
+
+  { "id": 97, "subject_id": 7, "name": "Index trong MongoDB", "description": "Tăng tốc độ truy vấn", "order": 4, "icon": "fas fa-search", "status": "active" },
+  { "id": 98, "subject_id": 7, "name": "Aggregation", "description": "Xử lý dữ liệu phức tạp", "order": 5, "icon": "fas fa-layer-group", "status": "active" },
+  { "id": 99, "subject_id": 7, "name": "Replica Set & Sharding", "description": "Tối ưu dữ liệu lớn", "order": 6, "icon": "fas fa-database", "status": "active" },
+
+  { "id": 100, "subject_id": 8, "name": "React Router", "description": "Quản lý route trong React", "order": 4, "icon": "fas fa-route", "status": "active" },
+  { "id": 101, "subject_id": 8, "name": "Redux cơ bản", "description": "Quản lý state tập trung", "order": 5, "icon": "fas fa-cogs", "status": "active" },
+  { "id": 102, "subject_id": 8, "name": "React Performance", "description": "Tối ưu hiệu suất", "order": 6, "icon": "fas fa-tachometer-alt", "status": "active" },
+
+  { "id": 103, "subject_id": 9, "name": "Angular Forms", "description": "Template-driven & Reactive Forms", "order": 4, "icon": "fas fa-clipboard", "status": "active" },
+  { "id": 104, "subject_id": 9, "name": "Angular Pipes", "description": "Biến đổi dữ liệu hiển thị", "order": 5, "icon": "fas fa-filter", "status": "active" },
+  { "id": 105, "subject_id": 9, "name": "Angular Testing", "description": "Unit test với Jasmine & Karma", "order": 6, "icon": "fas fa-vial", "status": "active" }
+]

@@ -1,0 +1,11 @@
+<script>
+const url=`https://tracnghiemfal2025-default-rtdb.asia-southeast1.firebasedatabase.app/subject.json`;
+
+async function getSubjects() {
+    const response = await fetch(url);
+    const data = await response.json();
+    console.log("Dữ liệu nhận được:", data);
+}
+
+getSubjects();
+</script>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trắc nghiệm kiến thức</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Nhúng font icon awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+      main {  padding: 20px; display: block;  }
+      section { background: var(--white); padding: 20px;
+        border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        max-width: 800px;  margin: auto;
+      }
+      section h2 { margin-top: 0; color: var(--primary); text-align: center;}
+      .timer {
+        font-size: 18px; color: var(--secondary);
+        text-align: right; margin-bottom: 20px; font-weight: 900;
+      }
+      .question { margin-bottom: 20px; padding: 15px;
+        background: var(--bg); border-radius: 6px;
+      }
+      .question h3 { margin: 0 0 10px 0; font-size: 18px; color: var(--primary); }
+      .options label { display: block; margin-bottom: 8px; cursor: pointer;}
+      .btn { background: var(--primary); color: var(--white);
+        border: none;  padding: 10px 20px; font-size: 16px;
+        border-radius: 6px; cursor: pointer; transition: 0.3s;
+        display: block; margin: auto;
+      }
+      button:hover { background: var(--secondary); }
+      #baitest form {max-height: 70vh;  overflow-y: auto; }
+    </style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <nav class="menu"><ul><li><a href="#">Môn học</a><a href="#">Bài thi</a></li></ul></nav>
+    <div class="user-info"> Hi Tèo<a href="#">Đổi MK</a></div>
+  </header>
+
+  <main>
+    <section id="baitest">
+      <h2>&#128221; Bài Test JavaScript Cơ bản1</h2>
+      <div class="timer">⏱ <span id="timer">00:00</span></div>
+      <form id="formtest">
+        <div class="question">
+          <h3>Câu 1: JavaScript thường được sử dụng để làm gì?</h3>
+          <div class="options">
+            <label><input type="radio" name="q1"> Thiết kế bố cục trang web</label>
+            <label><input type="radio" name="q1"> Xử lý dữ liệu phía server</label>
+            <label><input type="radio" name="q1"> Tạo tương tác động trên trình duyệt</label>
+            <label><input type="radio" name="q1"> Lưu trữ cơ sở dữ liệu</label>
+          </div>
+          <div class="ketqua"></div>
+        </div>
+
+        <div class="question">
+          <h3>Câu 2: Ký hiệu nào dùng để khai báo comment 1 dòng trong JS?</h3>
+          <div class="options">
+            <label><input type="radio" name="q2"> &lt;!-- --&gt;</label>
+            <label><input type="radio" name="q2"> //</label>
+            <label><input type="radio" name="q2"> /* ... */</label>
+            <label><input type="radio" name="q2"> #</label>
+          </div>
+            <div class="ketqua"></div>
+        </div>
+
+        <div class="question">
+          <h3>Câu 3: Biến nào trong JS hợp lệ?</h3>
+          <div class="options">
+            <label><input type="radio" name="q3"> let 2number = 5;</label>
+            <label><input type="radio" name="q3"> var my-name = "JS";</label>
+            <label><input type="radio" name="q3"> const myVar = 10;</label>
+            <label><input type="radio" name="q3"> let function = 20;</label>
+          </div>
+            <div class="ketqua"></div>
+        </div>
+
+        <button id="nutnopbai" class="btn" type="button">📤 Nộp bài</button>
+        <div id="ketquatest"></div>
+      </form>
+    </section>
+
+  </main>
+
+  <footer> 
+    <p>Website Trắc nghiệm kiến thức – công cụ học tập và rèn luyện dành cho sinh viên IT</p>
+  </footer>
+</body>
+</html>
+<script type="module">
+  //hiện các thành phần trong layout: menu, footer,...
+  import CommonController from "./controllers/CommonController.js";
+  CommonController.showMenu();  //hiện menu
+  CommonController.showUserInfo();//hiện lời chào
+  CommonController.showFooter();//hiện lời chào
+</script>
+
+
+<script type="module">
+import TestController from "./controllers/TestController.js";
+//lấy giá trị tham số id
+const urlparams = new URLSearchParams(location.search)
+const id = Number(urlparams.get("id")) || 0
+
+TestController.showTestDetail(id); //hiện chi tiếtbài test
+</script>

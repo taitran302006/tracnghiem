@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trắc nghiệm kiến thức</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Nhúng font icon awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    main { padding: 20px; display: block; }
+    #cacmonhoc .cards {
+      display: grid; gap: 25px;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    #cacmonhoc  .card {
+      background: var(--bg);  border-radius: 10px;
+      padding: 15px;   text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+      transition: transform 0.2s;
+    }
+    #cacmonhoc .card:hover {  transform: translateY(-5px); cursor: pointer; }
+    #cacmonhoc .card h3 a {  color: var(--primary); font-size: 18px; } 
+    #cacmonhoc .card h3 i { color:darkorange; font-weight: 900;}
+  </style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <nav class="menu"><ul><li><a href="#">Môn học</a><a href="#">Bài thi</a></li></ul></nav>
+    <div class="user-info"> Hi Tèo<a href="#">Đổi MK</a></div>
+  </header>
+  <main>
+    <section id="cacmonhoc" >
+    
+    </section>
+
+  </main>
+  <footer> 
+    <p>Website Trắc nghiệm kiến thức – công cụ học tập và rèn luyện dành cho sinh viên IT</p>
+  </footer>
+</body>
+</html>
+<script type="module">
+  //hiện các thành phần trong layout: menu, footer,...
+  import CommonController from "./controllers/CommonController.js";
+  CommonController.showMenu();  //hiện menu
+  CommonController.showUserInfo();//hiện lời chào
+  CommonController.showFooter();//hiện lời chào
+</script>
+
+<script type="module">
+  import SubjectController from "./controllers/SubjectController.js";
+  SubjectController.showSubjects(); //Hiện các môn học
+</script>

@@ -1,0 +1,1 @@
+export const BASE_URL = "https://tracnghiemfal2025-default-rtdb.asia-southeast1.firebasedatabase.app/";

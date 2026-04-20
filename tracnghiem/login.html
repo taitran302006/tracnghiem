@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trắc nghiệm kiến thức</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Nhúng font icon awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .form-content{padding:20px;}
+      form{display:flex;flex-direction:column;gap:15px;}
+      .form-group{display:flex;align-items:center;gap:10px;}
+      .form-group label{min-width:120px;font-weight:bold;}
+      .form-group input{flex:1;padding:10px;border:1px solid #ccc;border-radius:6px;}
+      .btn{ padding:8px 15px;border:none;border-radius:6px;color:#fff;
+            font-weight:bold;cursor:pointer;background:var(--green);}
+      .switch-link{margin-top:10px;}
+      .switch-link a{color:var(--primary);text-decoration:none;font-weight:bold;}
+      #thongbao {color:var(--red); margin-left: 10px;}
+  </style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <nav class="menu"><ul><li><a href="#">Môn học</a><a href="#">Bài thi</a></li></ul></nav>
+    <div class="user-info"> Hi Tèo<a href="#">Đổi MK</a></div>
+  </header>
+
+  <main>
+    <section class="content-section">
+      <h2>&#128273; Đăng nhập</h2>
+      <div class="form-content">
+        <form class="frm">
+          <div class="form-group">
+            <label for="email">&#9993; Email:</label>
+            <input type="email" id="email" required>
+          </div>
+          <div class="form-group">
+            <label for="password">&#128274; Mật khẩu:</label>
+            <input type="password" id="password" required>
+          </div>
+          <div>
+          <button class="btn" type="button">&#10148; Đăng nhập</button>
+          <b id="thongbao"></b>
+          </div>
+        </form>
+        <div class="switch-link">
+          Chưa có tài khoản? <a href="register.html">&#9998; Đăng ký</a>
+        </div>
+      </div>
+    </section>
+
+    <aside>
+      <div class="content-section notice">
+        <h2>&#128227; Thông báo</h2>
+        <p style="padding: 15px;">Hệ thống sẽ bảo trì ngày 15/09</p>
+      </div>
+      <div class="content-section ranking">
+        <h2>&#127942; Bảng xếp hạng</h2>
+        <ul class="ranking-list">
+          <li>Nguyễn Văn A <span class="score">95đ</span></li>
+          <li>Trần Thị B <span class="score">90đ</span></li>
+          <li>Lê Văn C <span class="score">88đ</span></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer> 
+    <p>Website Trắc nghiệm kiến thức – công cụ học tập và rèn luyện dành cho sinh viên IT</p>
+  </footer>
+</body>
+</html>
+<script type="module">
+  //hiện các thành phần trong layout: menu, footer,...
+  import CommonController from "./controllers/CommonController.js";
+  CommonController.showMenu();  //hiện menu
+  CommonController.showUserInfo();//hiện lời chào
+  CommonController.showFooter();//hiện lời chào
+</script>
+
+<script type="module">
+  sessionStorage.clear(); //thoát
+  import CommonController from "./controllers/CommonController.js";
+  document.querySelector("#email").focus();
+  document.querySelector(".btn").addEventListener("click", e =>CommonController.login(e))
+</script>

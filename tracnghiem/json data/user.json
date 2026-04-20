@@ -1,0 +1,92 @@
+[
+{
+    "fullName": "Nguyễn Thế Lai",
+    "email": "thelai@example.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:00:00Z"
+  },
+{
+    "fullName": "Phan Văn Sáu",
+    "email": "vansau@example.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:01:00Z"
+  },
+{
+    "fullName": "Nguyễn Văn Long",
+    "email": "longnv@gmail.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:02:00Z"
+  },
+{
+    "fullName": "Thầy Long Web",
+    "email": "thaylongweb@gmail.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:03:00Z"
+  },
+{
+    "fullName": "Trịnh Phi Anh",
+    "email": "phianh@example.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:04:00Z"
+  },
+{
+    "fullName": "Phan Vân Giỏi",
+    "email": "vangioi@example.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:05:00Z"
+  },
+{
+    "fullName": "Trần Tuyết Sơn",
+    "email": "tuyetson@example.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:06:00Z"
+  },
+{
+    "fullName": "Lê Trúc Anh",
+    "email": "trucanh@example.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:07:00Z"
+  },
+{
+    "fullName": "Phan Thị Ánh Xuân",
+    "email": "anhxuan@example.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:08:00Z"
+  },
+{
+    "fullName": "Trịnh Phi Trúc",
+    "email": "phitruc@example.com",
+    "password": "hehe",
+    "role": "student",
+    "avatar": "",
+    "status": "active",
+    "createdAt": "2025-08-25T10:09:00Z"
+  }
+]

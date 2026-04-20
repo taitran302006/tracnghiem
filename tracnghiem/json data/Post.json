@@ -1,0 +1,758 @@
+[
+  {
+    "id": 1,
+    "title": "Mẹo tạo form HTML5 hiệu quả",
+    "content": "<p>Trong bài viết này, chúng ta sẽ khám phá các mẹo để tạo biểu mẫu (form) với HTML5 một cách hiệu quả và thân thiện với người dùng:</p><pre><code>&lt;form action=\"/submit\" method=\"post\"&gt;\n  &lt;label for=\"email\"&gt;Email:&lt;/label&gt;\n  &lt;input type=\"email\" id=\"email\" name=\"email\" required placeholder=\"you@example.com\"&gt;\n  &lt;br&gt;\n  &lt;label for=\"dob\"&gt;Ngày sinh:&lt;/label&gt;\n  &lt;input type=\"date\" id=\"dob\" name=\"dob\" required&gt;\n  &lt;br&gt;\n  &lt;label for=\"avatar\"&gt>Avatar:&lt;/label&gt;\n  &lt;input type=\"file\" id=\"avatar\" name=\"avatar\" accept=\"image/png, image/jpeg\"&gt;\n  &lt;br&gt;\n  &lt;button type=\"submit\"&gt;Gửi&lt;/button&gt;\n&lt;/form&gt;</code></pre><p>Trích dẫn code từ trang Codecademy với “29 HTML snippets” giúp bạn không phải ghi lại từ đầu, tiết kiệm thời gian rất nhiều :contentReference[oaicite:1]{index=1}.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1802/1802977.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 61,
+    "author": "Admin",
+    "views": 150
+  },
+  {
+    "id": 2,
+    "title": "Cách nhúng ảnh trong HTML đúng chuẩn",
+    "content": "<p>Để nhúng ảnh vào trong trang HTML, bạn dùng thẻ <code>&lt;img&gt;</code> với `src` và `alt`. Ví dụ:</p><pre><code>&lt;img src=\"images/sample.jpg\" alt=\"Mô tả ảnh\" width=\"300\" height=\"200\"&gt;</code></pre><p>Luôn nhớ thêm `alt` để hỗ trợ SEO và cải thiện trải nghiệm người dùng, đặc biệt khi ảnh không tải được — theo khuyến nghị từ W3Schools :contentReference[oaicite:2]{index=2}.</p>",
+    "date": "2025-08-26",
+    "image": "https://uxwing.com/wp-content/themes/uxwing/download/code/coding-icon.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 68,
+    "author": "Lê Thị B",
+    "views": 98
+  },
+  {
+    "id": 3,
+    "title": "HTML5 Starter Template cơ bản",
+    "content": "<p>Bắt đầu một trang web với template HTML5 chuẩn sẽ giúp bạn có cấu trúc vững chắc:</p><pre><code>&lt;!DOCTYPE html&gt;\n&lt;html lang=\"vi\"&gt;\n&lt;head&gt;\n  &lt;meta charset=\"UTF-8\"&gt;\n  &lt;meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"&gt;\n  &lt;title>Trang Mẫu&lt;/title&gt;\n&lt;/head&gt;\n&lt;body&gt;\n  &lt;h1>&lt;!— Chào mừng đến trang mẫu —&gt;&lt;/h1&gt;\n&lt;/body&gt;\n&lt;/html&gt;</code></pre><p>Template này được dựa trên ghist “HTML5 Basic Snippet” hỗ trợ cấu hình tiêu đề, charset và viewport :contentReference[oaicite:3]{index=3}.</p>",
+    "date": "2025-08-25",
+    "image": "https://cdn-icons-png.flaticon.com/128/6509/6509613.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 75,
+    "author": "Nguyễn Văn C",
+    "views": 75
+  },
+
+  
+  {
+    "id": 4,
+    "title": "Thêm nút Like bằng JavaScript",
+    "content": "<p>JavaScript cho phép thêm tương tác với người dùng. Ví dụ, tạo nút Like đếm số lần nhấn:</p><pre><code>&lt;button id=\"likeBtn\"&gt;👍 Like&lt;/button&gt;\n&lt;p&gt;Số lượt thích: &lt;span id=\"count\"&gt;0&lt;/span&gt;&lt;/p&gt;\n&lt;script&gt;\n  let count = 0;\n  document.getElementById(\"likeBtn\").addEventListener(\"click\", function() {\n    count++;\n    document.getElementById(\"count\").textContent = count;\n  });\n&lt;/script&gt;</code></pre><p>Đây là ví dụ cơ bản giúp bạn hiểu cách bắt sự kiện và thay đổi DOM với JavaScript thuần ([developer.mozilla.org](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction?utm_source=chatgpt.com)).</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/25/25297.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 69,
+    "author": "Admin",
+    "views": 120
+  },
+  {
+    "id": 5,
+    "title": "Sử dụng Flexbox để bố cục trang web",
+    "content": "<p>CSS Flexbox là công cụ mạnh để tạo bố cục trang web linh hoạt:</p><pre><code>&lt;div class=\"container\"&gt;\n  &lt;div class=\"box\"&gt;Box 1&lt;/div&gt;\n  &lt;div class=\"box\"&gt;Box 2&lt;/div&gt;\n  &lt;div class=\"box\"&gt;Box 3&lt;/div&gt;\n&lt;/div&gt;\n\n&lt;style&gt;\n.container {\n  display: flex;\n  justify-content: space-around;\n  align-items: center;\n  height: 200px;\n  background-color: #f0f0f0;\n}\n.box {\n  background: #4CAF50;\n  color: white;\n  padding: 20px;\n}\n&lt;/style&gt;</code></pre><p>Flexbox giúp bạn căn chỉnh phần tử dễ dàng và thích nghi mọi kích thước màn hình ([css-tricks.com](https://css-tricks.com/snippets/css/a-guide-to-flexbox/?utm_source=chatgpt.com)).</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1055/1055687.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 62,
+    "author": "Nguyễn Văn C",
+    "views": 134
+  },
+  {
+    "id": 6,
+    "title": "Tạo thanh điều hướng đơn giản với HTML & CSS",
+    "content": "<p>Thanh điều hướng (navbar) giúp người dùng dễ dàng di chuyển trên website. Đây là mẫu navbar cơ bản:</p><pre><code>&lt;nav&gt;\n  &lt;ul&gt;\n    &lt;li&gt;&lt;a href=\"#\"&gt;Trang chủ&lt;/a&gt;&lt;/li&gt;\n    &lt;li&gt;&lt;a href=\"#\"&gt;Giới thiệu&lt;/a&gt;&lt;/li&gt;\n    &lt;li&gt;&lt;a href=\"#\"&gt;Liên hệ&lt;/a&gt;&lt;/li&gt;\n  &lt;/ul&gt;\n&lt;/nav&gt;\n\n&lt;style&gt;\nnav ul {\n  list-style-type: none;\n  background: #333;\n  padding: 0;\n  margin: 0;\n  display: flex;\n}\nnav ul li {\n  margin: 0;\n}\nnav ul li a {\n  color: white;\n  padding: 14px 20px;\n  text-decoration: none;\n  display: block;\n}\nnav ul li a:hover {\n  background: #575757;\n}\n&lt;/style&gt;</code></pre><p>Đây là cấu trúc navbar phổ biến để bắt đầu dự án web của bạn ([freecodecamp.org](https://www.freecodecamp.org/news/html-and-css-code-examples/?utm_source=chatgpt.com)).</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/992/992700.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 63,
+    "author": "Lê Thị B",
+    "views": 90
+  },
+
+  
+  {
+    "id": 7,
+    "title": "Tạo Form Đăng ký với HTML và CSS",
+    "content": "<p>Mẫu form đăng ký đơn giản với HTML và CSS giúp bạn làm quen với cách tạo form nhập liệu:</p><pre><code>&lt;form&gt;\n  &lt;label for=\"name\"&gt;Họ và tên&lt;/label&gt;\n  &lt;input type=\"text\" id=\"name\" name=\"name\" placeholder=\"Nhập họ và tên\" required&gt;\n  &lt;label for=\"email\"&gt;Email&lt;/label&gt;\n  &lt;input type=\"email\" id=\"email\" name=\"email\" placeholder=\"Nhập email\" required&gt;\n  &lt;label for=\"password\"&gt;Mật khẩu&lt;/label&gt;\n  &lt;input type=\"password\" id=\"password\" name=\"password\" required&gt;\n  &lt;button type=\"submit\"&gt;Đăng ký&lt;/button&gt;\n&lt;/form&gt;\n\n&lt;style&gt;\nform {\n  max-width: 300px;\n  margin: auto;\n  background: #f9f9f9;\n  padding: 20px;\n  border-radius: 8px;\n}\nlabel {\n  display: block;\n  margin-top: 10px;\n}\ninput, button {\n  width: 100%;\n  padding: 8px;\n  margin-top: 5px;\n}\nbutton {\n  background: #4CAF50;\n  color: white;\n  border: none;\n}\n&lt;/style&gt;</code></pre><p>Mẫu form này dễ dùng và phù hợp cho các trang đăng ký cơ bản.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/747/747376.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 64,
+    "author": "Admin",
+    "views": 115
+  },
+  {
+    "id": 8,
+    "title": "Sử dụng LocalStorage để Lưu Dữ Liệu",
+    "content": "<p>JavaScript cung cấp LocalStorage để lưu dữ liệu ngay trên trình duyệt:</p><pre><code>&lt;input type=\"text\" id=\"username\" placeholder=\"Nhập tên\"&gt;\n&lt;button id=\"saveBtn\"&gt;Lưu&lt;/button&gt;\n&lt;p&gt;Xin chào, &lt;span id=\"greeting\"&gt;&lt;/span&gt;&lt;/p&gt;\n\n&lt;script&gt;\nconst input = document.getElementById('username');\nconst greeting = document.getElementById('greeting');\n\ndocument.getElementById('saveBtn').addEventListener('click', () =&gt; {\n  localStorage.setItem('name', input.value);\n  greeting.textContent = input.value;\n});\n\nwindow.onload = () =&gt; {\n  const saved = localStorage.getItem('name');\n  if(saved) greeting.textContent = saved;\n};\n&lt;/script&gt;</code></pre><p>Ví dụ này giúp bạn hiểu cách lưu và lấy dữ liệu từ trình duyệt, tiện cho các ứng dụng nhỏ.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/942/942748.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 70,
+    "author": "Nguyễn Văn C",
+    "views": 150
+  },
+  {
+    "id": 9,
+    "title": "Tạo Modal Popup đơn giản",
+    "content": "<p>Modal giúp hiển thị nội dung nổi bật mà không cần chuyển trang. Đây là ví dụ modal cơ bản:</p><pre><code>&lt;button id=\"openModal\"&gt;Mở Modal&lt;/button&gt;\n&lt;div id=\"modal\" class=\"modal\"&gt;\n  &lt;div class=\"modal-content\"&gt;\n    &lt;span id=\"closeModal\"&gt;&amp;times;&lt;/span&gt;\n    &lt;p&gt;Đây là nội dung modal&lt;/p&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n\n&lt;style&gt;\n.modal {display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);}\n.modal-content {background:white;margin:15% auto;padding:20px;width:300px;border-radius:8px;}\n#closeModal {float:right;cursor:pointer;}\n&lt;/style&gt;\n\n&lt;script&gt;\nconst modal = document.getElementById('modal');\ndocument.getElementById('openModal').onclick = () =&gt; modal.style.display = 'block';\ndocument.getElementById('closeModal').onclick = () =&gt; modal.style.display = 'none';\nwindow.onclick = e =&gt; {if(e.target === modal) modal.style.display = 'none';}\n&lt;/script&gt;</code></pre><p>Modal này có thể dùng cho thông báo, đăng nhập hoặc hiển thị chi tiết nội dung.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1828/1828778.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 74,
+    "author": "Lê Thị B",
+    "views": 95
+  },
+
+
+  {
+    "id": 10,
+    "title": "Tạo Thanh Điều Hướng (Navbar) Responsive",
+    "content": "<p>Thanh điều hướng (navbar) là phần quan trọng của website. Đây là ví dụ cơ bản với HTML, CSS và JavaScript:</p><pre><code>&lt;nav class=\"navbar\"&gt;\n  &lt;div class=\"logo\"&gt;MySite&lt;/div&gt;\n  &lt;ul id=\"menu\" class=\"menu\"&gt;\n    &lt;li&gt;&lt;a href=\"#\"&gt;Trang chủ&lt;/a&gt;&lt;/li&gt;\n    &lt;li&gt;&lt;a href=\"#\"&gt;Giới thiệu&lt;/a&gt;&lt;/li&gt;\n    &lt;li&gt;&lt;a href=\"#\"&gt;Dịch vụ&lt;/a&gt;&lt;/li&gt;\n    &lt;li&gt;&lt;a href=\"#\"&gt;Liên hệ&lt;/a&gt;&lt;/li&gt;\n  &lt;/ul&gt;\n  &lt;div id=\"toggle\" class=\"toggle\"&gt;&#9776;&lt;/div&gt;\n&lt;/nav&gt;\n\n&lt;style&gt;\nbody {margin:0;font-family:Arial;}\n.navbar {display:flex;justify-content:space-between;align-items:center;padding:10px;background:#333;color:white;}\n.menu {list-style:none;display:flex;margin:0;padding:0;}\n.menu li {margin-left:20px;}\n.menu a {color:white;text-decoration:none;}\n.toggle {display:none;cursor:pointer;}\n@media(max-width:600px){.menu{display:none;flex-direction:column;}.menu.show{display:flex;}.toggle{display:block;}}\n&lt;/style&gt;\n\n&lt;script&gt;\nconst menu = document.getElementById('menu');\ndocument.getElementById('toggle').addEventListener('click',()=>{\n  menu.classList.toggle('show');\n});\n&lt;/script&gt;</code></pre><p>Navbar này tự động thu gọn trên màn hình nhỏ, phù hợp cho thiết kế responsive.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1828/1828859.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 65,
+    "author": "Admin",
+    "views": 180
+  },
+  {
+    "id": 11,
+    "title": "Làm Đồng Hồ Kỹ Thuật Số bằng JavaScript",
+    "content": "<p>Một bài tập thú vị để luyện JavaScript cơ bản: tạo đồng hồ kỹ thuật số hiển thị giờ thực.</p><pre><code>&lt;div id=\"clock\" style=\"font-size:2em;text-align:center;margin-top:20px;\"&gt;&lt;/div&gt;\n\n&lt;script&gt;\nfunction updateClock(){\n  const now = new Date();\n  const h = String(now.getHours()).padStart(2,'0');\n  const m = String(now.getMinutes()).padStart(2,'0');\n  const s = String(now.getSeconds()).padStart(2,'0');\n  document.getElementById('clock').textContent = `${h}:${m}:${s}`;\n}\nsetInterval(updateClock,1000);\nupdateClock();\n&lt;/script&gt;</code></pre><p>Đây là ví dụ luyện cách sử dụng <code>setInterval</code>, <code>Date()</code> và DOM manipulation.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1827/1827511.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 72,
+    "author": "Nguyễn Văn C",
+    "views": 210
+  },
+  {
+    "id": 12,
+    "title": "Tạo Thẻ Sản Phẩm với Flexbox",
+    "content": "<p>CSS Flexbox giúp sắp xếp các phần tử dễ dàng. Ví dụ này tạo thẻ sản phẩm đẹp và responsive:</p><pre><code>&lt;div class=\"container\"&gt;\n  &lt;div class=\"card\"&gt;\n    &lt;img src=\"https://via.placeholder.com/150\" alt=\"Sản phẩm\"&gt;\n    &lt;h3&gt;Sản phẩm 1&lt;/h3&gt;\n    &lt;p&gt;Giá: $10&lt;/p&gt;\n  &lt;/div&gt;\n  &lt;div class=\"card\"&gt;\n    &lt;img src=\"https://via.placeholder.com/150\" alt=\"Sản phẩm\"&gt;\n    &lt;h3&gt;Sản phẩm 2&lt;/h3&gt;\n    &lt;p&gt;Giá: $20&lt;/p&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n\n&lt;style&gt;\n.container{display:flex;gap:20px;flex-wrap:wrap;justify-content:center;}\n.card{border:1px solid #ddd;padding:10px;border-radius:8px;width:150px;text-align:center;}\n.card img{width:100%;border-radius:8px;}\n&lt;/style&gt;</code></pre><p>Với Flexbox, bạn có thể tạo layout đẹp mắt mà không cần float hay table.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/3082/3082031.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 75,
+    "author": "Lê Thị B",
+    "views": 130
+  },
+
+
+  {
+    "id": 13,
+    "title": "Làm Modal Popup đơn giản bằng HTML, CSS, JS",
+    "content": "<p>Modal là cửa sổ bật lên để hiển thị nội dung. Ví dụ này sẽ giúp bạn tạo một modal đơn giản:</p><pre><code>&lt;button id=\"openModal\"&gt;Mở Modal&lt;/button&gt;\n\n&lt;div id=\"myModal\" class=\"modal\"&gt;\n  &lt;div class=\"modal-content\"&gt;\n    &lt;span class=\"close\"&gt;&times;&lt;/span&gt;\n    &lt;p&gt;Xin chào! Đây là modal.&lt;/p&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n\n&lt;style&gt;\n.modal {display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.5);}\n.modal-content {background:#fff;margin:15% auto;padding:20px;width:300px;border-radius:10px;}\n.close {float:right;cursor:pointer;font-size:20px;}\n&lt;/style&gt;\n\n&lt;script&gt;\nconst modal = document.getElementById('myModal');\nconst btn = document.getElementById('openModal');\nconst span = document.querySelector('.close');\nbtn.onclick = () => modal.style.display = 'block';\nspan.onclick = () => modal.style.display = 'none';\nwindow.onclick = (e) => {if(e.target==modal) modal.style.display='none';}\n&lt;/script&gt;</code></pre><p>Modal là thành phần UI phổ biến, dùng để hiển thị thông báo hoặc form.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1828/1828774.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 63,
+    "author": "Admin",
+    "views": 155
+  },
+  {
+    "id": 14,
+    "title": "Hiệu Ứng Loading Spinner với CSS",
+    "content": "<p>Spinner thường dùng để báo hiệu đang tải dữ liệu. Ví dụ này chỉ dùng CSS:</p><pre><code>&lt;div class=\"spinner\"&gt;&lt;/div&gt;\n\n&lt;style&gt;\n.spinner {\n  border:8px solid #f3f3f3;\n  border-top:8px solid #3498db;\n  border-radius:50%;\n  width:60px;height:60px;\n  animation:spin 1s linear infinite;\n  margin:50px auto;\n}\n@keyframes spin {0%{transform:rotate(0deg);}100%{transform:rotate(360deg);}}\n&lt;/style&gt;</code></pre><p>Đây là ví dụ cơ bản để tạo hiệu ứng tải dữ liệu đẹp mắt và nhẹ nhàng.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1828/1828843.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 71,
+    "author": "Nguyễn Văn A",
+    "views": 140
+  },
+  {
+    "id": 15,
+    "title": "Tạo Thanh Tiến Trình (Progress Bar)",
+    "content": "<p>Progress bar dùng để hiển thị mức độ hoàn thành. Đây là ví dụ đơn giản:</p><pre><code>&lt;div class=\"progress-container\"&gt;\n  &lt;div class=\"progress-bar\" style=\"width:70%\"&gt;70%&lt;/div&gt;\n&lt;/div&gt;\n\n&lt;style&gt;\n.progress-container {width:100%;background:#f3f3f3;border-radius:20px;overflow:hidden;margin:20px auto;height:30px;}\n.progress-bar {height:100%;background:#4caf50;text-align:center;color:#fff;line-height:30px;}\n&lt;/style&gt;</code></pre><p>Thanh tiến trình giúp người dùng theo dõi trạng thái tải hoặc tiến độ công việc.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1828/1828791.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 73,
+    "author": "Lê Thị B",
+    "views": 165
+  },
+
+  
+  {
+    "id": 16,
+    "title": "Tạo Menu Dropdown Đơn Giản",
+    "content": "<p>Menu dropdown giúp hiển thị nhiều mục lựa chọn mà không tốn diện tích. Ví dụ cơ bản:</p><pre><code>&lt;div class=\"dropdown\"&gt;\n  &lt;button class=\"dropbtn\"&gt;Menu&lt;/button&gt;\n  &lt;div class=\"dropdown-content\"&gt;\n    &lt;a href=\"#\"&gt;Trang chủ&lt;/a&gt;\n    &lt;a href=\"#\"&gt;Giới thiệu&lt;/a&gt;\n    &lt;a href=\"#\"&gt;Liên hệ&lt;/a&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n\n&lt;style&gt;\n.dropdown {position: relative;display: inline-block;}\n.dropbtn {background: #3498db;color: white;padding: 10px;border: none;cursor: pointer;}\n.dropdown-content {display: none;position: absolute;background: #f9f9f9;box-shadow: 0px 8px 16px rgba(0,0,0,0.2);min-width: 160px;}\n.dropdown-content a {color: black;padding: 12px 16px;text-decoration: none;display: block;}\n.dropdown:hover .dropdown-content {display: block;}\n.dropdown:hover .dropbtn {background: #2980b9;}\n&lt;/style&gt;</code></pre><p>Menu dropdown giúp điều hướng website gọn gàng và tiện lợi hơn.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1828/1828859.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 64,
+    "author": "Admin",
+    "views": 178
+  },
+  {
+    "id": 17,
+    "title": "Hiệu Ứng Tooltip với CSS",
+    "content": "<p>Tooltip là hộp nhỏ xuất hiện khi rê chuột vào một phần tử. Đây là cách làm đơn giản:</p><pre><code>&lt;div class=\"tooltip\"&gt;Di chuột vào đây\n  &lt;span class=\"tooltiptext\"&gt;Đây là Tooltip&lt;/span&gt;\n&lt;/div&gt;\n\n&lt;style&gt;\n.tooltip {position: relative;display: inline-block;cursor: pointer;}\n.tooltip .tooltiptext {visibility: hidden;width: 120px;background: #555;color: #fff;text-align: center;padding: 5px;border-radius: 6px;position: absolute;z-index: 1;bottom: 125%;left: 50%;margin-left: -60px;opacity: 0;transition: opacity 0.3s;}\n.tooltip:hover .tooltiptext {visibility: visible;opacity: 1;}\n&lt;/style&gt;</code></pre><p>Tooltip là cách tuyệt vời để cung cấp thêm thông tin mà không làm rối giao diện.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1828/1828911.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 72,
+    "author": "Nguyễn Văn A",
+    "views": 150
+  },
+  {
+    "id": 18,
+    "title": "Thanh Điều Hướng Sticky (Fixed Navbar)",
+    "content": "<p>Navbar cố định trên đầu trang giúp người dùng điều hướng nhanh chóng. Ví dụ:</p><pre><code>&lt;div class=\"navbar\"&gt;\n  &lt;a href=\"#\"&gt;Trang chủ&lt;/a&gt;\n  &lt;a href=\"#\"&gt;Dịch vụ&lt;/a&gt;\n  &lt;a href=\"#\"&gt;Liên hệ&lt;/a&gt;\n&lt;/div&gt;\n\n&lt;style&gt;\nbody {margin: 0;font-family: Arial;}\n.navbar {position: fixed;top: 0;width: 100%;background: #333;overflow: hidden;}\n.navbar a {float: left;display: block;color: #f2f2f2;text-align: center;padding: 14px 16px;text-decoration: none;}\n.navbar a:hover {background: #ddd;color: black;}\n&lt;/style&gt;</code></pre><p>Sticky navbar giúp cải thiện trải nghiệm người dùng, đặc biệt trên các trang dài.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1828/1828906.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 75,
+    "author": "Lê Thị B",
+    "views": 192
+  },
+
+
+  {
+    "id": 19,
+    "title": "Hướng dẫn Cơ Bản về Git Commit",
+    "content": "<p>Git là công cụ quản lý mã nguồn mạnh mẽ. Một trong những thao tác quan trọng nhất là <strong>git commit</strong>. Dưới đây là ví dụ cơ bản:</p><pre><code>$ git init\n$ git add .\n$ git commit -m \"Initial commit\"</code></pre><p>Lệnh trên khởi tạo kho Git, thêm toàn bộ file và tạo commit đầu tiên. <br>Bạn có thể xem lịch sử commit bằng:</p><pre><code>$ git log</code></pre><p>Việc sử dụng commit message rõ ràng sẽ giúp bạn và đồng đội dễ dàng làm việc nhóm hơn.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/2111/2111432.png",
+    "status": "active",
+    "subject_id": 4,
+    "topic_id": 81,
+    "author": "Admin",
+    "views": 175
+  },
+  {
+    "id": 20,
+    "title": "Tạo Server Đơn Giản với Node.js",
+    "content": "<p>Node.js giúp xây dựng server nhanh và nhẹ. Ví dụ cơ bản:</p><pre><code>const http = require('http');\n\nconst server = http.createServer((req, res) => {\n  res.writeHead(200, {'Content-Type': 'text/plain'});\n  res.end('Xin chào từ server Node.js!');\n});\n\nserver.listen(3000, () => {\n  console.log('Server chạy tại http://localhost:3000');\n});</code></pre><p>Chạy file trên bằng <code>node server.js</code> và truy cập <code>http://localhost:3000</code> để xem kết quả. <br>Đây là bước đầu để bạn làm quen với Node.js & Express.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919825.png",
+    "status": "active",
+    "subject_id": 5,
+    "topic_id": 86,
+    "author": "Nguyễn Văn A",
+    "views": 190
+  },
+  {
+    "id": 21,
+    "title": "Tạo Database MySQL Đơn Giản",
+    "content": "<p>MySQL là hệ quản trị cơ sở dữ liệu phổ biến. Dưới đây là cách tạo database và bảng cơ bản:</p><pre><code>CREATE DATABASE quiz_app;\n\nUSE quiz_app;\n\nCREATE TABLE users (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  name VARCHAR(50),\n  email VARCHAR(100)\n);</code></pre><p>Lệnh trên tạo một CSDL tên <code>quiz_app</code> và một bảng <code>users</code>. Bạn có thể thêm dữ liệu bằng:</p><pre><code>INSERT INTO users (name, email) VALUES ('Nguyen Van A', 'a@example.com');</code></pre><p>Đây là bước đầu để bạn học cách quản lý dữ liệu với MySQL.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/528/528260.png",
+    "status": "active",
+    "subject_id": 6,
+    "topic_id": 91,
+    "author": "Lê Thị B",
+    "views": 210
+  },
+
+
+  {
+    "id": 22,
+    "title": "Tạo Collection và Thêm Dữ Liệu trong MongoDB",
+    "content": "<p>MongoDB là cơ sở dữ liệu NoSQL phổ biến. Dưới đây là ví dụ cách tạo collection và thêm dữ liệu:</p><pre><code>// Mở Mongo Shell hoặc MongoDB Compass\nuse quiz_app\n\ndb.users.insertOne({\n  name: \"Nguyen Van A\",\n  email: \"a@example.com\",\n  score: 95\n});</code></pre><p>Lệnh trên tạo một cơ sở dữ liệu <code>quiz_app</code> và thêm một document mới vào collection <code>users</code>. <br>Bạn có thể tìm dữ liệu:</p><pre><code>db.users.find({name: \"Nguyen Van A\"})</code></pre><p>MongoDB rất linh hoạt và không yêu cầu schema cố định, phù hợp cho ứng dụng web hiện đại.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919836.png",
+    "status": "active",
+    "subject_id": 7,
+    "topic_id": 94,
+    "author": "Admin",
+    "views": 200
+  },
+  {
+    "id": 23,
+    "title": "Tạo Component Đầu Tiên trong React",
+    "content": "<p>React là thư viện mạnh mẽ để xây dựng UI. Đây là ví dụ tạo component đầu tiên:</p><pre><code>import React from 'react';\n\nfunction Hello() {\n  return &lt;h1&gt;Xin chào từ React!&lt;/h1&gt;;\n}\n\nexport default Hello;</code></pre><p>Bạn có thể sử dụng component này trong <code>App.js</code>:</p><pre><code>import Hello from './Hello';\n\nfunction App() {\n  return (\n    &lt;div&gt;\n      &lt;Hello /&gt;\n    &lt;/div&gt;\n  );\n}\n\nexport default App;</code></pre><p>React sử dụng JSX, giúp viết HTML và JavaScript cùng nhau rất tiện lợi.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919851.png",
+    "status": "active",
+    "subject_id": 8,
+    "topic_id": 97,
+    "author": "Nguyễn Văn A",
+    "views": 220
+  },
+  {
+    "id": 24,
+    "title": "Tạo Component Đầu Tiên với Angular",
+    "content": "<p>Angular là framework mạnh mẽ cho front-end. Đây là ví dụ tạo component:</p><pre><code>// Tạo component bằng Angular CLI\nng generate component hello\n\n// hello.component.ts\nimport { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-hello',\n  template: '&lt;h1&gt;Xin chào từ Angular!&lt;/h1&gt;',\n  styles: ['h1 { color: red; }']\n})\nexport class HelloComponent { }</code></pre><p>Sau khi tạo component, bạn thêm selector <code>&lt;app-hello&gt;&lt;/app-hello&gt;</code> vào <code>app.component.html</code> để hiển thị.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919831.png",
+    "status": "active",
+    "subject_id": 9,
+    "topic_id": 100,
+    "author": "Lê Thị B",
+    "views": 230
+  },
+
+
+  {
+    "id": 25,
+    "title": "Tạo Component Đầu Tiên với Vue.js",
+    "content": "<p>Vue.js là framework front-end linh hoạt và dễ học. Đây là ví dụ component cơ bản:</p><pre><code>&lt;!-- Hello.vue --&gt;\n&lt;template&gt;\n  &lt;h1&gt;Xin chào từ Vue.js!&lt;/h1&gt;\n&lt;/template&gt;\n\n&lt;script&gt;\nexport default {\n  name: 'Hello'\n}\n&lt;/script&gt;\n\n&lt;style scoped&gt;\nh1 { color: green; }\n&lt;/style&gt;</code></pre><p>Để hiển thị component, bạn import vào <code>App.vue</code>:</p><pre><code>&lt;template&gt;\n  &lt;div&gt;\n    &lt;Hello /&gt;\n  &lt;/div&gt;\n&lt;/template&gt;</code></pre><p>Vue cho phép xây dựng UI nhanh chóng với cú pháp dễ hiểu.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/2111/2111375.png",
+    "status": "active",
+    "subject_id": 10,
+    "topic_id": 103,
+    "author": "Admin",
+    "views": 205
+  },
+  {
+    "id": 26,
+    "title": "Thiết Kế REST API Cơ Bản với Express",
+    "content": "<p>REST API là chuẩn phổ biến để xây dựng dịch vụ web. Ví dụ API với Node.js và Express:</p><pre><code>const express = require('express');\nconst app = express();\nconst PORT = 3000;\n\napp.use(express.json());\n\napp.get('/api/users', (req, res) =&gt; {\n  res.json([{id: 1, name: 'Nguyen Van A'}, {id: 2, name: 'Le Thi B'}]);\n});\n\napp.post('/api/users', (req, res) =&gt; {\n  const user = req.body;\n  res.status(201).json({message: 'User created', user});\n});\n\napp.listen(PORT, () =&gt; console.log(`API running on http://localhost:${PORT}`));</code></pre><p>REST API giúp tách biệt front-end và back-end, dễ mở rộng và bảo trì.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/2645/2645897.png",
+    "status": "active",
+    "subject_id": 11,
+    "topic_id": 106,
+    "author": "Nguyễn Văn A",
+    "views": 250
+  },
+  {
+    "id": 27,
+    "title": "Giới Thiệu TypeScript: Biến và Kiểu Dữ Liệu",
+    "content": "<p>TypeScript mở rộng JavaScript với hệ thống kiểu mạnh mẽ. Ví dụ khai báo biến với kiểu:</p><pre><code>let username: string = 'Nguyen Van A';\nlet score: number = 100;\nlet isPassed: boolean = true;\n\nfunction greet(name: string): string {\n  return `Xin chào, ${name}`;\n}\n\nconsole.log(greet(username));</code></pre><p>TypeScript giúp code dễ đọc, ít lỗi và dễ bảo trì hơn. Bạn có thể biên dịch sang JavaScript bằng:</p><pre><code>tsc filename.ts</code></pre>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968381.png",
+    "status": "active",
+    "subject_id": 12,
+    "topic_id": 109,
+    "author": "Lê Thị B",
+    "views": 300
+  },
+
+  {
+    "id": 28,
+    "title": "Kết Nối Firebase và Lưu Dữ Liệu Realtime Database",
+    "content": "<p>Firebase Realtime Database cho phép lưu dữ liệu thời gian thực. Ví dụ kết nối và thêm dữ liệu:</p><pre><code>// Cài đặt Firebase SDK\n// &lt;script src=\"https://www.gstatic.com/firebasejs/9.0.0/firebase-app.js\"&gt;&lt;/script&gt;\n// &lt;script src=\"https://www.gstatic.com/firebasejs/9.0.0/firebase-database.js\"&gt;&lt;/script&gt;\n\nimport { initializeApp } from \"firebase/app\";\nimport { getDatabase, ref, set } from \"firebase/database\";\n\nconst firebaseConfig = {\n  apiKey: \"YOUR_API_KEY\",\n  authDomain: \"YOUR_DOMAIN\",\n  databaseURL: \"YOUR_DB_URL\",\n  projectId: \"YOUR_PROJECT_ID\"\n};\n\nconst app = initializeApp(firebaseConfig);\nconst db = getDatabase(app);\n\nfunction writeUserData(userId, name, email) {\n  set(ref(db, 'users/' + userId), {\n    username: name,\n    email: email\n  });\n}</code></pre><p>Bạn chỉ cần gọi <code>writeUserData()</code> để ghi dữ liệu. Firebase rất hữu ích cho các ứng dụng thi trắc nghiệm nhỏ gọn.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968350.png",
+    "status": "active",
+    "subject_id": 13,
+    "topic_id": 112,
+    "author": "Admin",
+    "views": 310
+  },
+  {
+    "id": 29,
+    "title": "Tạo Route Đầu Tiên với Laravel",
+    "content": "<p>Laravel là framework PHP mạnh mẽ. Đây là ví dụ route đầu tiên:</p><pre><code>// routes/web.php\n\nuse Illuminate\\Support\\Facades\\Route;\n\nRoute::get('/', function () {\n    return view('welcome');\n});\n\nRoute::get('/quiz', function () {\n    return 'Chào mừng đến trang thi trắc nghiệm!';\n});</code></pre><p>Bạn có thể tạo Controller:</p><pre><code>php artisan make:controller QuizController</code></pre><p>Và gọi Controller trong route để quản lý logic gọn gàng.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919830.png",
+    "status": "active",
+    "subject_id": 14,
+    "topic_id": 115,
+    "author": "Nguyễn Văn A",
+    "views": 280
+  },
+  {
+    "id": 30,
+    "title": "Xây Dựng View Đơn Giản với Django",
+    "content": "<p>Django là framework Python mạnh mẽ. Đây là ví dụ view đơn giản:</p><pre><code># views.py\nfrom django.http import HttpResponse\n\ndef home(request):\n    return HttpResponse('Chào mừng đến ứng dụng thi trắc nghiệm!')</code></pre><p>Đăng ký URL:</p><pre><code># urls.py\nfrom django.urls import path\nfrom . import views\n\nurlpatterns = [\n    path('', views.home, name='home'),\n]</code></pre><p>Chạy server:</p><pre><code>python manage.py runserver</code></pre><p>Django hỗ trợ MVC mạnh mẽ, phù hợp xây dựng hệ thống lớn.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919837.png",
+    "status": "active",
+    "subject_id": 15,
+    "topic_id": 118,
+    "author": "Lê Thị B",
+    "views": 340
+  },
+
+  
+  {
+    "id": 31,
+    "title": "Tạo Repository Mới trên GitHub và Clone Về Máy",
+    "content": "<p>GitHub giúp quản lý mã nguồn dễ dàng. Để tạo repo mới:</p><ol><li>Đăng nhập GitHub, nhấn <strong>New Repository</strong>.</li><li>Đặt tên repo, chọn Public hoặc Private.</li><li>Nhấn <strong>Create Repository</strong>.</li></ol><p>Sau đó clone repo về máy:</p><pre><code>git clone https://github.com/username/my-repo.git</code></pre><p>Sau khi clone, bạn có thể tạo file mới, commit và đẩy lại GitHub:</p><pre><code>git add .\ngit commit -m \"First commit\"\ngit push origin main</code></pre><p>Vậy là bạn đã có dự án trên GitHub để làm việc nhóm dễ dàng!</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/733/733609.png",
+    "status": "active",
+    "subject_id": 4,
+    "topic_id": 70,
+    "author": "Admin",
+    "views": 350
+  },
+  {
+    "id": 32,
+    "title": "Tạo Server Đơn Giản với Node.js và Express",
+    "content": "<p>Node.js và Express giúp tạo server web nhanh chóng. Ví dụ cơ bản:</p><pre><code>// Cài đặt Express\nnpm init -y\nnpm install express\n\n// index.js\nconst express = require('express');\nconst app = express();\nconst PORT = 3000;\n\napp.get('/', (req, res) => {\n  res.send('Xin chào từ server Express!');\n});\n\napp.listen(PORT, () => {\n  console.log(`Server đang chạy tại http://localhost:${PORT}`);\n});</code></pre><p>Chạy server bằng:</p><pre><code>node index.js</code></pre><p>Express giúp bạn nhanh chóng xây dựng API và ứng dụng web mạnh mẽ.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919825.png",
+    "status": "active",
+    "subject_id": 5,
+    "topic_id": 78,
+    "author": "Nguyễn Văn A",
+    "views": 400
+  },
+  {
+    "id": 33,
+    "title": "Tạo Database và Bảng Đơn Giản với MySQL",
+    "content": "<p>MySQL là hệ quản trị cơ sở dữ liệu phổ biến. Đây là ví dụ tạo database và bảng:</p><pre><code>-- Tạo cơ sở dữ liệu\nCREATE DATABASE quiz_app;\n\n-- Sử dụng database\nUSE quiz_app;\n\n-- Tạo bảng users\nCREATE TABLE users (\n  id INT AUTO_INCREMENT PRIMARY KEY,\n  name VARCHAR(100),\n  email VARCHAR(100),\n  score INT\n);\n\n-- Thêm dữ liệu mẫu\nINSERT INTO users (name, email, score)\nVALUES ('Nguyen Van A', 'a@example.com', 95);</code></pre><p>MySQL hỗ trợ nhiều kiểu dữ liệu, chỉ mục, và quan hệ giữa bảng, phù hợp các hệ thống thi trắc nghiệm lớn.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919836.png",
+    "status": "active",
+    "subject_id": 6,
+    "topic_id": 85,
+    "author": "Lê Thị B",
+    "views": 380
+  },
+
+  {
+    "id": 34,
+    "title": "Sử Dụng Nhánh (Branch) trong Git Để Phát Triển Tính Năng",
+    "content": "<p>Branch trong Git cho phép làm việc song song trên nhiều tính năng mà không ảnh hưởng đến code chính.</p><pre><code>// Tạo nhánh mới\n git checkout -b feature/login\n\n// Kiểm tra nhánh hiện tại\n git branch\n\n// Quay lại nhánh chính\n git checkout main\n\n// Gộp nhánh vào main\n git merge feature/login</code></pre><p>Việc sử dụng branch giúp teamwork hiệu quả và tránh xung đột code.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/2111/2111432.png",
+    "status": "active",
+    "subject_id": 4,
+    "topic_id": 72,
+    "author": "Admin",
+    "views": 290
+  },
+  {
+    "id": 35,
+    "title": "Middleware trong Express: Quản Lý Request Dễ Dàng",
+    "content": "<p>Middleware trong Express là hàm trung gian xử lý request trước khi trả về response. Ví dụ:</p><pre><code>const express = require('express');\nconst app = express();\n\n// Middleware log request\napp.use((req, res, next) => {\n  console.log(`${req.method} ${req.url}`);\n  next();\n});\n\napp.get('/', (req, res) => {\n  res.send('Hello World');\n});\n\napp.listen(3000, () => console.log('Server chạy tại port 3000'));</code></pre><p>Middleware giúp bảo mật, logging, xác thực người dùng...</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919825.png",
+    "status": "active",
+    "subject_id": 5,
+    "topic_id": 80,
+    "author": "Nguyễn Văn A",
+    "views": 320
+  },
+  {
+    "id": 36,
+    "title": "Truy Vấn Cơ Bản Trong MySQL",
+    "content": "<p>MySQL hỗ trợ nhiều loại truy vấn SQL để lấy dữ liệu:</p><pre><code>-- Lấy toàn bộ dữ liệu từ bảng users\nSELECT * FROM users;\n\n-- Lấy người có điểm cao nhất\nSELECT name, score FROM users ORDER BY score DESC LIMIT 1;\n\n-- Tìm người theo email\nSELECT * FROM users WHERE email='a@example.com';</code></pre><p>Kết hợp các câu lệnh SELECT, WHERE, ORDER BY, LIMIT giúp tìm dữ liệu nhanh chóng.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919836.png",
+    "status": "active",
+    "subject_id": 6,
+    "topic_id": 86,
+    "author": "Lê Thị B",
+    "views": 300
+  },
+
+  
+  {
+    "id": 37,
+    "title": "Kết Nối MongoDB với Node.js bằng Mongoose",
+    "content": "<p>MongoDB là cơ sở dữ liệu NoSQL phổ biến. Kết hợp với Mongoose giúp thao tác dễ hơn:</p><pre><code>// Cài đặt Mongoose\nnpm install mongoose\n\n// index.js\nconst mongoose = require('mongoose');\n\nmongoose.connect('mongodb://localhost:27017/quiz_app')\n  .then(() => console.log('Kết nối MongoDB thành công'))\n  .catch(err => console.error(err));\n\n// Tạo Schema\nconst UserSchema = new mongoose.Schema({\n  name: String,\n  email: String,\n  score: Number\n});\n\nconst User = mongoose.model('User', UserSchema);\n\n// Thêm người dùng mới\nconst newUser = new User({ name: 'Nguyen Van A', email: 'a@example.com', score: 90 });\nnewUser.save();</code></pre><p>Mongoose giúp định nghĩa schema, validate dữ liệu và dễ dàng thao tác với MongoDB.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919836.png",
+    "status": "active",
+    "subject_id": 7,
+    "topic_id": 90,
+    "author": "Trần Minh",
+    "views": 410
+  },
+  {
+    "id": 38,
+    "title": "Tạo Component Đơn Giản Trong ReactJS",
+    "content": "<p>ReactJS giúp xây dựng UI hiện đại bằng component. Ví dụ component cơ bản:</p><pre><code>// Cài đặt React\nnpx create-react-app my-app\ncd my-app\nnpm start\n\n// App.js\nimport React from 'react';\n\nfunction Hello() {\n  return <h1>Xin chào ReactJS!</h1>;\n}\n\nexport default Hello;</code></pre><p>Mỗi component là một khối UI độc lập, giúp quản lý giao diện dễ dàng.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1126/1126012.png",
+    "status": "active",
+    "subject_id": 8,
+    "topic_id": 94,
+    "author": "Nguyễn Văn A",
+    "views": 430
+  },
+  {
+    "id": 39,
+    "title": "Tạo Project Angular và Component Đầu Tiên",
+    "content": "<p>Angular là framework mạnh mẽ cho ứng dụng web. Bắt đầu với Angular CLI:</p><pre><code>// Cài Angular CLI\nnpm install -g @angular/cli\n\n// Tạo project\nng new my-app\ncd my-app\nng serve\n\n// Tạo component mới\nng generate component hello\n</code></pre><p>Sau đó mở <code>hello.component.html</code> và viết:</p><pre><code><h1>Xin chào Angular!</h1></code></pre><p>Angular hỗ trợ MVC, binding dữ liệu và module hóa mạnh mẽ.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919851.png",
+    "status": "active",
+    "subject_id": 9,
+    "topic_id": 97,
+    "author": "Lê Thị B",
+    "views": 395
+  },
+
+  
+  {
+    "id": 40,
+    "title": "Index trong MongoDB: Tối Ưu Hiệu Năng Truy Vấn",
+    "content": "<p>Index giúp MongoDB truy vấn nhanh hơn, đặc biệt với dữ liệu lớn:</p><pre><code>// Tạo index trên cột email\ndb.users.createIndex({ email: 1 });\n\n// Xem danh sách index\ndb.users.getIndexes();\n\n// Truy vấn tối ưu hơn\nconst user = db.users.findOne({ email: 'a@example.com' });</code></pre><p>Hãy tạo index trên những trường thường xuyên được tìm kiếm hoặc lọc.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968342.png",
+    "status": "active",
+    "subject_id": 7,
+    "topic_id": 91,
+    "author": "Nguyễn Văn C",
+    "views": 420
+  },
+  {
+    "id": 41,
+    "title": "Sử Dụng React Hooks: useState và useEffect",
+    "content": "<p>React Hooks giúp quản lý state và lifecycle dễ dàng hơn.</p><pre><code>import React, { useState, useEffect } from 'react';\n\nfunction Counter() {\n  const [count, setCount] = useState(0);\n\n  useEffect(() => {\n    document.title = `Bạn đã click ${count} lần`;\n  }, [count]);\n\n  return (\n    <div>\n      <p>Bạn đã click {count} lần</p>\n      <button onClick={() => setCount(count + 1)}>Click</button>\n    </div>\n  );\n}\n\nexport default Counter;</code></pre><p>useState giúp quản lý dữ liệu, còn useEffect xử lý logic khi component thay đổi.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1126/1126012.png",
+    "status": "active",
+    "subject_id": 8,
+    "topic_id": 95,
+    "author": "Lê Thị D",
+    "views": 450
+  },
+  {
+    "id": 42,
+    "title": "Angular Services: Chia Sẻ Dữ Liệu Giữa Các Component",
+    "content": "<p>Services trong Angular giúp chia sẻ dữ liệu giữa các component:</p><pre><code>// Tạo service\nng generate service data\n\n// data.service.ts\nimport { Injectable } from '@angular/core';\n@Injectable({ providedIn: 'root' })\nexport class DataService {\n  private message = 'Xin chào từ Service!';\n  getMessage() { return this.message; }\n}\n\n// Sử dụng trong component\nimport { DataService } from './data.service';\nconstructor(private data: DataService) {}\nthis.msg = this.data.getMessage();</code></pre><p>Services giúp code sạch hơn, dễ bảo trì và tái sử dụng logic.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919851.png",
+    "status": "active",
+    "subject_id": 9,
+    "topic_id": 98,
+    "author": "Trần Văn E",
+    "views": 390
+  },
+
+  
+  {
+    "id": 43,
+    "title": "Aggregation Pipeline trong MongoDB",
+    "content": "<p>Aggregation Pipeline là cách mạnh mẽ để xử lý và phân tích dữ liệu trong MongoDB:</p><pre><code>// Ví dụ tính tổng điểm người dùng theo nhóm lớp\n db.users.aggregate([\n   { $group: { _id: \"$class\", totalScore: { $sum: \"$score\" } } },\n   { $sort: { totalScore: -1 } }\n ]);\n</code></pre><p>Pipeline gồm nhiều bước như <code>$match</code>, <code>$group</code>, <code>$sort</code>... giúp tối ưu xử lý dữ liệu ngay trong DB.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968342.png",
+    "status": "active",
+    "subject_id": 7,
+    "topic_id": 92,
+    "author": "Nguyễn Văn F",
+    "views": 510
+  },
+  {
+    "id": 44,
+    "title": "Quản Lý Form với React Hook Form",
+    "content": "<p>React Hook Form giúp quản lý form dễ dàng, gọn nhẹ hơn:</p><pre><code>import React from 'react';\nimport { useForm } from 'react-hook-form';\n\nfunction MyForm() {\n  const { register, handleSubmit } = useForm();\n  const onSubmit = data => console.log(data);\n\n  return (\n    <form onSubmit={handleSubmit(onSubmit)}>\n      <input {...register('username')} placeholder='Tên đăng nhập' />\n      <input type='password' {...register('password')} placeholder='Mật khẩu' />\n      <button type='submit'>Đăng nhập</button>\n    </form>\n  );\n}\n\nexport default MyForm;</code></pre><p>Thư viện này giúp validation và quản lý state form nhẹ nhàng hơn so với cách truyền thống.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1126/1126012.png",
+    "status": "active",
+    "subject_id": 8,
+    "topic_id": 96,
+    "author": "Lê Thị G",
+    "views": 470
+  },
+  {
+    "id": 45,
+    "title": "Routing Trong Angular với Angular Router",
+    "content": "<p>Angular Router giúp tạo SPA (Single Page Application) dễ dàng:</p><pre><code>// app-routing.module.ts\nimport { NgModule } from '@angular/core';\nimport { RouterModule, Routes } from '@angular/router';\nimport { HomeComponent } from './home/home.component';\nimport { AboutComponent } from './about/about.component';\n\nconst routes: Routes = [\n  { path: '', component: HomeComponent },\n  { path: 'about', component: AboutComponent }\n];\n\n@NgModule({\n  imports: [RouterModule.forRoot(routes)],\n  exports: [RouterModule]\n})\nexport class AppRoutingModule {}</code></pre><p>Chỉ cần dùng <code>&lt;router-outlet&gt;</code> trong template để hiển thị nội dung theo route.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/919/919851.png",
+    "status": "active",
+    "subject_id": 9,
+    "topic_id": 99,
+    "author": "Trần Văn H",
+    "views": 425
+  },
+
+
+  {
+    "id": 46,
+    "title": "Sử Dụng Flexbox Để Xây Dựng Layout Web",
+    "content": "<p>Flexbox giúp căn chỉnh phần tử dễ dàng và linh hoạt:</p><pre><code>&lt;style&gt;\n.container {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n.item {\n  background: #4CAF50;\n  color: white;\n  padding: 20px;\n}\n&lt;/style&gt;\n\n&lt;div class='container'&gt;\n  &lt;div class='item'&gt;Item 1&lt;/div&gt;\n  &lt;div class='item'&gt;Item 2&lt;/div&gt;\n  &lt;div class='item'&gt;Item 3&lt;/div&gt;\n&lt;/div&gt;</code></pre><p>Flexbox rất hữu ích để tạo layout responsive, giúp web hiển thị đẹp trên mọi thiết bị.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/732/732212.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 61,
+    "author": "Nguyễn Văn A",
+    "views": 600
+  },
+  {
+    "id": 47,
+    "title": "Hiểu Về Scope và Hoisting Trong JavaScript",
+    "content": "<p>Scope xác định nơi biến có thể truy cập, còn hoisting là quá trình JS đưa khai báo biến/hàm lên đầu phạm vi:</p><pre><code>console.log(a); // undefined\nvar a = 5;\n\nsayHello(); // Xin chào!\nfunction sayHello() {\n  console.log('Xin chào!');\n}\n</code></pre><p>Biến khai báo bằng <code>var</code> được hoisting nhưng không gán giá trị. Với <code>let</code> và <code>const</code>, hoisting xảy ra nhưng không thể truy cập trước khi khai báo.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968292.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 68,
+    "author": "Trần Văn B",
+    "views": 580
+  },
+  {
+    "id": 48,
+    "title": "Lập Trình OOP Trong JavaScript Với Class",
+    "content": "<p>Class trong JS là cú pháp giúp viết OOP dễ hơn:</p><pre><code>class Animal {\n  constructor(name) {\n    this.name = name;\n  }\n  speak() {\n    console.log(`${this.name} kêu!`);\n  }\n}\n\nclass Dog extends Animal {\n  speak() {\n    console.log(`${this.name} sủa gâu gâu!`);\n  }\n}\n\nconst dog = new Dog('Milu');\ndog.speak();</code></pre><p>OOP giúp tổ chức code tốt hơn và dễ tái sử dụng khi dự án phức tạp.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1199/1199124.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 75,
+    "author": "Lê Thị C",
+    "views": 550
+  },
+
+  
+  {
+    "id": 49,
+    "title": "Tạo Form Đăng Ký Đẹp Với HTML5 & CSS3",
+    "content": "<p>HTML5 cung cấp nhiều thuộc tính mới giúp tạo form dễ hơn:</p><pre><code>&lt;style&gt;\nform {\n  max-width: 300px;\n  margin: auto;\n  padding: 20px;\n  background: #f2f2f2;\n  border-radius: 10px;\n}\ninput {\n  width: 100%;\n  padding: 10px;\n  margin: 10px 0;\n  border: 1px solid #ccc;\n  border-radius: 5px;\n}\n&lt;/style&gt;\n\n&lt;form&gt;\n  &lt;h2&gt;Đăng ký&lt;/h2&gt;\n  &lt;input type='text' placeholder='Họ tên' required&gt;\n  &lt;input type='email' placeholder='Email' required&gt;\n  &lt;input type='password' placeholder='Mật khẩu' required&gt;\n  &lt;button type='submit'&gt;Đăng ký&lt;/button&gt;\n&lt;/form&gt;</code></pre><p>HTML5 có sẵn validation như <code>type='email'</code>, <code>required</code> giúp giảm JavaScript code.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/888/888859.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 62,
+    "author": "Nguyễn Văn A",
+    "views": 640
+  },
+  {
+    "id": 50,
+    "title": "Sự Khác Nhau Giữa == và === Trong JavaScript",
+    "content": "<p>JavaScript có hai toán tử so sánh chính: <code>==</code> và <code>===</code>.</p><pre><code>console.log(5 == '5');  // true (so sánh giá trị, ép kiểu)\nconsole.log(5 === '5'); // false (so sánh cả kiểu dữ liệu)\n\nconsole.log(null == undefined);  // true\nconsole.log(null === undefined); // false</code></pre><p>Nên sử dụng <code>===</code> để tránh bug do ép kiểu ngầm trong JS.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968292.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 69,
+    "author": "Trần Văn B",
+    "views": 610
+  },
+  {
+    "id": 51,
+    "title": "Tạo Getter và Setter Trong Lập Trình OOP JavaScript",
+    "content": "<p>Getter/Setter giúp kiểm soát truy cập thuộc tính trong class:</p><pre><code>class Person {\n  constructor(name) {\n    this._name = name;\n  }\n\n  get name() {\n    return this._name;\n  }\n\n  set name(newName) {\n    if (newName.length &lt; 2) {\n      console.log('Tên quá ngắn!');\n    } else {\n      this._name = newName;\n    }\n  }\n}\n\nconst user = new Person('An');\nconsole.log(user.name);\nuser.name = 'B';\nconsole.log(user.name);\n</code></pre><p>Kỹ thuật này giúp bảo vệ dữ liệu và áp dụng logic khi thay đổi giá trị thuộc tính.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1199/1199124.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 76,
+    "author": "Lê Thị C",
+    "views": 590
+  },
+
+  
+  {
+    "id": 52,
+    "title": "Tạo Bảng Đẹp Với HTML5 & CSS3",
+    "content": "<p>Bảng HTML có thể làm đẹp chỉ với CSS đơn giản:</p><pre><code>&lt;style&gt;\ntable {\n  width: 80%;\n  margin: auto;\n  border-collapse: collapse;\n}\nth, td {\n  border: 1px solid #ccc;\n  padding: 10px;\n  text-align: center;\n}\nth {\n  background: #f4f4f4;\n}\ntr:nth-child(even) {\n  background: #f9f9f9;\n}\n&lt;/style&gt;\n\n&lt;table&gt;\n  &lt;tr&gt;\n    &lt;th&gt;Tên&lt;/th&gt;\n    &lt;th&gt;Tuổi&lt;/th&gt;\n    &lt;th&gt;Email&lt;/th&gt;\n  &lt;/tr&gt;\n  &lt;tr&gt;\n    &lt;td&gt;An&lt;/td&gt;\n    &lt;td&gt;20&lt;/td&gt;\n    &lt;td&gt;an@gmail.com&lt;/td&gt;\n  &lt;/tr&gt;\n  &lt;tr&gt;\n    &lt;td&gt;Bình&lt;/td&gt;\n    &lt;td&gt;22&lt;/td&gt;\n    &lt;td&gt;binh@gmail.com&lt;/td&gt;\n  &lt;/tr&gt;\n&lt;/table&gt;</code></pre><p>Kết hợp CSS với <code>:nth-child()</code> giúp bảng dễ nhìn hơn.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1006/1006771.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 62,
+    "author": "Nguyễn Văn A",
+    "views": 500
+  },
+  {
+    "id": 53,
+    "title": "Lặp Mảng Nhanh Với forEach Trong JavaScript",
+    "content": "<p>Hàm <code>forEach</code> giúp duyệt mảng gọn hơn:</p><pre><code>const numbers = [1, 2, 3, 4, 5];\nnumbers.forEach((num, index) =&gt; {\n  console.log(`Phần tử thứ ${index + 1}: ${num}`);\n});</code></pre><p>Kết quả:<br>Phần tử thứ 1: 1<br>Phần tử thứ 2: 2<br>Phần tử thứ 3: 3...</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968292.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 69,
+    "author": "Trần Văn B",
+    "views": 480
+  },
+  {
+    "id": 54,
+    "title": "Class Đơn Giản Quản Lý Sách Trong JavaScript",
+    "content": "<p>Ví dụ nhỏ về class để quản lý sách:</p><pre><code>class Book {\n  constructor(title, author) {\n    this.title = title;\n    this.author = author;\n  }\n  display() {\n    console.log(`${this.title} - ${this.author}`);\n  }\n}\n\nconst book1 = new Book('Lập trình JS', 'Nguyễn Văn A');\nbook1.display();</code></pre><p>Class giúp mô hình hóa dữ liệu và hành vi dễ hơn trong JavaScript OOP.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1199/1199124.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 76,
+    "author": "Lê Thị C",
+    "views": 460
+  },
+
+  {
+    "id": 55,
+    "title": "Mẹo CSS: Căn Giữa Hoàn Toàn Với Flexbox",
+    "content": "<p>Dùng Flexbox để căn giữa phần tử nhanh chóng:</p><pre><code>&lt;style&gt;\n.container {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  height: 100vh;\n  background: #f0f0f0;\n}\n.box {\n  width: 150px;\n  height: 150px;\n  background: #3498db;\n  color: white;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  border-radius: 10px;\n}\n&lt;/style&gt;\n\n&lt;div class=\"container\"&gt;\n  &lt;div class=\"box\"&gt;Hello&lt;/div&gt;\n&lt;/div&gt;</code></pre><p>Flexbox giúp căn giữa cả chiều ngang và dọc chỉ với vài dòng CSS.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/732/732190.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 63,
+    "author": "Nguyễn Văn D",
+    "views": 420
+  },
+  {
+    "id": 56,
+    "title": "Mẹo JS: Dùng Template Literals Để Viết Chuỗi Dễ Hơn",
+    "content": "<p>Template literals giúp nối chuỗi và biến nhanh chóng:</p><pre><code>const name = 'An';\nconst age = 25;\nconsole.log(`Xin chào, tôi là ${name}, ${age} tuổi.`);\n</code></pre><p>Không cần nối chuỗi bằng dấu <code>+</code>, dễ đọc và dễ bảo trì hơn.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968292.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 70,
+    "author": "Trần Văn E",
+    "views": 410
+  },
+  {
+    "id": 57,
+    "title": "Mẹo OOP: Dùng Getter/Setter Trong Class JavaScript",
+    "content": "<p>Getter/Setter giúp kiểm soát dữ liệu trong object:</p><pre><code>class User {\n  constructor(name) {\n    this._name = name;\n  }\n  get name() {\n    return this._name.toUpperCase();\n  }\n  set name(newName) {\n    this._name = newName.trim();\n  }\n}\n\nconst u = new User('an');\nconsole.log(u.name); // AN\nu.name = ' Bình ';\nconsole.log(u.name); // BÌNH</code></pre><p>Kỹ thuật này giúp kiểm soát dữ liệu khi thay đổi thuộc tính.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1199/1199124.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 77,
+    "author": "Lê Thị F",
+    "views": 400
+  },
+
+  
+  {
+    "id": 58,
+    "title": "Mẹo CSS: Sử Dụng Biến (CSS Variables)",
+    "content": "<p>CSS Variables giúp dễ dàng đổi màu và theme toàn trang:</p><pre><code>&lt;style&gt;\n:root {\n  --main-color: #4caf50;\n  --text-color: #fff;\n}\n.btn {\n  background: var(--main-color);\n  color: var(--text-color);\n  padding: 10px 20px;\n  border: none;\n  border-radius: 5px;\n}\n.btn:hover {\n  background: #45a049;\n}\n&lt;/style&gt;\n\n&lt;button class=\"btn\"&gt;Click Me&lt;/button&gt;</code></pre><p>Với biến CSS, bạn có thể thay đổi theme chỉ bằng đổi giá trị biến trong <code>:root</code>.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968242.png",
+    "status": "active",
+    "subject_id": 1,
+    "topic_id": 64,
+    "author": "Nguyễn Văn D",
+    "views": 350
+  },
+  {
+    "id": 59,
+    "title": "Mẹo JS: Sử Dụng Optional Chaining",
+    "content": "<p>Optional Chaining giúp tránh lỗi khi truy cập object lồng nhau:</p><pre><code>const user = {\n  profile: {\n    name: 'An'\n  }\n};\n\nconsole.log(user?.profile?.name); // An\nconsole.log(user?.address?.street); // undefined, không báo lỗi</code></pre><p>Cách này rất hữu ích khi xử lý dữ liệu API chưa đầy đủ.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/5968/5968292.png",
+    "status": "active",
+    "subject_id": 2,
+    "topic_id": 71,
+    "author": "Trần Văn E",
+    "views": 360
+  },
+  {
+    "id": 60,
+    "title": "Mẹo OOP: Static Method Trong Class JavaScript",
+    "content": "<p>Static method giúp viết hàm tiện ích mà không cần tạo object:</p><pre><code>class MathUtil {\n  static square(x) {\n    return x * x;\n  }\n}\n\nconsole.log(MathUtil.square(5)); // 25</code></pre><p>Static method hữu ích khi bạn chỉ cần hàm tính toán mà không phải khởi tạo đối tượng.</p>",
+    "date": "2025-08-27",
+    "image": "https://cdn-icons-png.flaticon.com/128/1199/1199124.png",
+    "status": "active",
+    "subject_id": 3,
+    "topic_id": 78,
+    "author": "Lê Thị F",
+    "views": 370
+  }
+]
+

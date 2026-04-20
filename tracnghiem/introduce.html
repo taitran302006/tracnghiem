@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trắc nghiệm kiến thức</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Nhúng font icon awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .intro h2 { background: var(--blue); color: #fff; }
+    .intro-content { padding: 15px; line-height: 1.6; }
+    .intro-content h3 { color: var(--primary); margin-top: 20px; font-size: 16px;}
+    .intro-content p { margin: 10px 0; text-align: justify; }
+  </style>
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <nav class="menu"><ul><li><a href="#">Môn học</a><a href="#">Bài thi</a></li></ul></nav>
+    <div class="user-info"> Hi Tèo<a href="#">Đổi MK</a></div>
+  </header>
+
+  <main>
+    <section class="content-section intro">
+      <h2>&#8505; Giới thiệu Website</h2>
+      <div class="intro-content">
+        <h3>&#128187; Dịch vụ</h3>
+        <p>
+          Website <b>Trắc nghiệm kiến thức</b> cung cấp hệ thống bài test trực tuyến đa dạng 
+          trong nhiều lĩnh vực CNTT: HTML, CSS, JavaScript, Node.js, Cơ sở dữ liệu, và nhiều 
+          công nghệ web khác. Người dùng có thể tham gia các đề thi mẫu, tự kiểm tra trình độ, 
+          cũng như luyện tập theo từng chủ đề nhỏ.
+        </p>
+        <p>
+          Ngoài ra, website còn tích hợp hệ thống xếp hạng, thông báo, và các bài viết hướng dẫn 
+          học tập, giúp sinh viên nắm bắt kiến thức hiệu quả hơn.
+        </p>
+
+        <h3>&#127942; Lợi ích</h3>
+        <p>
+          - Củng cố kiến thức qua các bài test có độ khó từ cơ bản đến nâng cao. <br>
+          - Tạo động lực học tập thông qua bảng xếp hạng và so sánh kết quả. <br>
+          - Giúp sinh viên luyện tập kỹ năng làm bài nhanh chóng, chính xác, quen với hình thức thi trực tuyến. <br>
+          - Tiết kiệm thời gian nhờ hệ thống chấm điểm tự động và phản hồi ngay lập tức.
+        </p>
+
+        <h3>&#128161; Mục tiêu</h3>
+        <p>
+          Trang web hướng đến việc trở thành một công cụ học tập hữu ích cho sinh viên IT, 
+          giúp các bạn vừa học, vừa ôn luyện, vừa kiểm tra năng lực bản thân. 
+          Trong tương lai, chúng tôi sẽ mở rộng thêm nhiều môn học, 
+          xây dựng kho đề phong phú hơn và mang đến trải nghiệm học tập trực tuyến toàn diện.
+        </p>
+      </div>
+    </section>
+
+    <aside>
+      <div class="content-section notice">
+        <h2>&#128227; Thông báo</h2>
+        <p style="padding: 15px;">Hệ thống sẽ bảo trì ngày 15/09</p>
+      </div>
+      <div class="content-section ranking">
+        <h2>&#127942; Bảng xếp hạng</h2>
+        <ul class="ranking-list">
+          <li>Nguyễn Văn A <span class="score">95đ</span></li>
+          <li>Trần Thị B <span class="score">90đ</span></li>
+          <li>Lê Văn C <span class="score">88đ</span></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer> 
+    <p>Website Trắc nghiệm kiến thức – công cụ học tập và rèn luyện dành cho sinh viên IT</p>
+  </footer>
+</body>
+</html>
+<script type="module">
+  //hiện các thành phần trong layout: menu, footer,...
+  import CommonController from "./controllers/CommonController.js";
+  CommonController.showMenu();  //hiện menu
+  CommonController.showUserInfo();//hiện lời chào
+  CommonController.showFooter();//hiện lời chào
+</script>

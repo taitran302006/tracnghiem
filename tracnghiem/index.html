@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trắc nghiệm kiến thức</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Nhúng font icon awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+<style>
+    #cacbaitestnoibat .cards {
+      display: grid; gap: 15px;  padding: 15px;
+      grid-template-columns: repeat(auto-fit, minmax(30%, 1fr));
+    }
+    #cacbaitestnoibat .card {
+      background: var(--bg);  border-radius: 8px; padding: 10px; text-align: center;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+    }
+    #cacbaitestnoibat .card h3 {  margin: 10px 0;  font-size: 22px; height: 45px; }
+    #cacbaitestnoibat .card h3 a {   color: var(--primary); font-size: 0.9em;  }
+
+    /* các môn học*/
+    #cacmonhoc .cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(45%, 1fr));
+      gap: 15px; padding: 10px;
+    }
+    #cacmonhoc  .card {
+      border-radius: 8px; padding: 10px; text-align: center;
+      background-color: var(--white);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.3); 
+      display: flex ; align-items: center;
+    }
+    #cacmonhoc .card h3 a {color: var(--primary); font-size: 1.1em; }
+
+    /* Bài viết hướng dẫn */
+    #cacbaiviet .guide-list { list-style: none; padding: 15px; margin: 0; }
+    #cacbaiviet .guide-list li {
+      padding: 8px 10px;  margin-bottom: 5px;
+      border-left: 4px solid var(--purple);
+      background: #fafafa;  border-radius: 4px;
+    }
+    #cacbaiviet .guide-list li a { color: var(--text); font-size: 1.1em;}   
+    #cacbaiviet h2 { background: var(--purple); color: #fff; }
+  </style>
+
+
+</head>
+<body>
+  <header>
+    <div class="logo">Trắc nghiệm kiến thức</div>
+    <nav class="menu"><ul><li><a href="#">Môn học</a><a href="#">Bài thi</a></li></ul></nav>
+    <div class="user-info"> Hi Tèo<a href="#">Đổi MK</a></div>
+  </header>
+
+  <main>
+    <section id="cacbaitestnoibat" class="content-section highlight">
+      <h2>&#11088; Bài Test nổi bật</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>&#128221; Test 1</h3>
+          <p>Môn: JavaScript</p>
+          <button>Bắt đầu</button>
+        </div>
+        <div class="card">
+          <h3>&#128221; Test 2</h3>
+          <p>Môn: HTML5</p>
+          <button>Bắt đầu</button>
+        </div>
+      </div>
+    </section>
+    <section id="cacmonhoc" class="content-section courses">
+      <h2>&#128218; Các môn học</h2>
+      <div class="cards">
+        <div class="card"><h3>&#128214; HTML5 & CSS3</h3></div>
+        <div class="card"><h3>&#128214; JavaScript</h3></div>
+        <div class="card"><h3>&#128214; Node.js</h3></div>
+        <div class="card"><h3>&#128214; HTML5 & CSS3</h3></div>
+      </div>
+    </section>
+    <section id="cacbaiviet" class="content-section">
+      <h2>&#9997; Bài viết hướng dẫn demo</h2>
+      <ul class="guide-list">
+        <li>Cách làm bài test hiệu quả</li>
+        <li>Giới thiệu Firebase cho người mới</li>
+        <li>Responsive Web Design cơ bản</li>
+         <li>Cách làm bài test hiệu quả</li>
+        <li>Giới thiệu Firebase cho người mới</li>
+        <li>Responsive Web Design cơ bản</li>
+      </ul>
+    </section>
+    <aside>
+      <div class="content-section notice">
+        <h2>&#128227; Thông báo</h2>
+        <p style="padding: 15px;">Hệ thống sẽ bảo trì ngày 15/09</p>
+      </div>
+      <div class="content-section ranking">
+        <h2>&#127942; Bảng xếp hạng</h2>
+        <ul class="ranking-list">
+          <li>Nguyễn Văn A <span class="score">95đ</span></li>
+          <li>Trần Thị B <span class="score">90đ</span></li>
+          <li>Lê Văn C <span class="score">88đ</span></li>
+        </ul>
+      </div>
+    </aside>
+  </main>
+
+  <footer> 
+    <p>Website Trắc nghiệm kiến thức – công cụ học tập và rèn luyện dành cho sinh viên IT</p>
+  </footer>
+</body>
+</html>
+<script type="module">
+  //hiện các thành phần trong layout: menu, footer,...
+  import CommonController from "./controllers/CommonController.js";
+  CommonController.showMenu();  //hiện menu
+  CommonController.showUserInfo();//hiện lời chào
+  CommonController.showFooter();//hiện lời chào
+</script>
+
+<script type="module">
+  import HomeController from "./controllers/HomeController.js";
+  HomeController.showHotTests(); //hiện các bài test bổi bật
+  HomeController.showActiveSubjects(); //hiện các môn học  
+  HomeController.showActivePosts(); //hiện các bài viết 
+</script>

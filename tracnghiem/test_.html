@@ -1,0 +1,11 @@
+<script>
+let url =`https://tracnghiemfal2025-default-rtdb.asia-southeast1.firebasedatabase.app/subject.json`
+fetch(url)
+.then( response => { // response là đối tượng HTTP Response
+    if (!response.ok) throw new Error("Lỗi HTTP: " + response.status);
+    return response.json(); // chuyển dữ liệu thành JSON , gán xuống biến data bên dưới
+  })
+.then(data => {
+    console.log("Dữ liệu nhận được:", data);
+})
+</script>

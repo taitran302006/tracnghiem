@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "test_id": 1,               
+    "email": "emailcủangườilàmbài",       
+    "score": 8,                
+    "totalQuestions": 10,       
+    "correctAnswers": 8,        
+    "wrongAnswers": 2,          
+    "duration": 750,            
+    "startedAt": "2025-09-01T08:15:00Z",
+    "submittedAt": "2025-09-01T08:27:30Z",
+    "status": "completed",     
+    "answers": [
+      { "question_id": 1, "selected": [1], "correct": true },
+      { "question_id": 2, "selected": [0], "correct": false },
+      { "question_id": 3, "selected": [2], "correct": true }
+    ]
+  }
+]
